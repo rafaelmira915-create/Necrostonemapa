@@ -10,8 +10,10 @@
   "rotas": [],
   "nascimento": "Incerto",
   "morte": "26/11/2026",
-  "foto": "",
-  "fotos": [],
+  "foto": "fotos/425f3ddb5a6d810ca29cf0e4beddb3bc.jpg",
+  "fotos": [
+   "fotos/425f3ddb5a6d810ca29cf0e4beddb3bc.jpg"
+  ],
   "detalhes": {
    "Área": "Desporto",
    "Biografia": "Futebolista e treinador brasileiro, conhecido como Juary. Representou o FC Porto e marcou o golo decisivo da vitória por 2–1 sobre o Bayern Munique na final da Taça dos Campeões Europeus de 1987, em Viena. Jogou também pelo Santos e trabalhou nas categorias de formação da Caldense.",
