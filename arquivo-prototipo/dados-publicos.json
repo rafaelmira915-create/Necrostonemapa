@@ -1,5 +1,73 @@
 [
  {
+  "nome": "Roberto Alves Machado Guedes",
+  "areas": [
+   "Industrial"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "Incerto",
+  "morte": "26/11/2026",
+  "foto": "fotos/427f3ddb5a6d812c94f6c51fcdd87f26.jpg",
+  "fotos": [
+   "fotos/427f3ddb5a6d812c94f6c51fcdd87f26.jpg"
+  ],
+  "detalhes": {
+   "Área": "Industrial",
+   "Biografia": "Empresário português da quarta geração da família Guedes, ligado à administração e à expansão internacional da Aveleda. Fundou o Zoo Santo Inácio, inaugurado em 2000 em Avintes, Vila Nova de Gaia. O seu percurso empresarial já era reconhecido antes do falecimento, nomeadamente pela distinção conjunta com António Guedes pela Revista de Vinhos.",
+   "Data de morte": "26/11/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Óbito em 26/11/2026; anúncio na imprensa em 27/11/2026. Data de nascimento, destino funerário e jazigo não confirmados. Não confundir com Roberto van Zeller Guedes, seu pai, nem com outros homónimos. Fotografia publicada pelo ECO. Área: atividade empresarial e vitivinicultura.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "Incerto",
+   "Nome": "Roberto Alves Machado Guedes"
+  }
+ },
+ {
+  "nome": "Orlando José de Campos Marques Pinto",
+  "areas": [
+   "Militar",
+   "Educação"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "22/03/1921",
+  "morte": "25/07/2011",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Militar, Educação",
+   "Biografia": "Tenente-coronel português, nascido em Angola. Viveu em vários territórios de administração portuguesa durante a carreira militar e dedicou-se ao ensino após a reforma. Opositor ao Estado Novo, foi homenageado pela Assembleia da República após o seu falecimento em Oeiras.",
+   "Data de morte": "25/07/2011",
+   "Informação extra": "Fonte: Assembleia da República, Voto de Pesar n.º 7/XII, de julho de 2011.",
+   "Data de nascimento": "22/03/1921",
+   "Nome": "Orlando José de Campos Marques Pinto"
+  }
+ },
+ {
+  "nome": "Maria José Nogueira Pinto",
+  "areas": [
+   "Política",
+   "Advocacia"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "23/03/1952",
+  "morte": "",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Política, Advocacia",
+   "Biografia": "Jurista e política portuguesa, nascida em Lisboa. Exerceu funções de subsecretária de Estado da Cultura e deputada à Assembleia da República. Dedicou parte do seu percurso à solidariedade social. Foi homenageada pelo Parlamento em julho de 2011.",
+   "Informação extra": "Fonte: Assembleia da República, Voto de Pesar n.º 2/XII, de 20 de julho de 2011.",
+   "Data de nascimento": "23/03/1952",
+   "Nome": "Maria José Nogueira Pinto"
+  }
+ },
+ {
   "nome": "Juary Jorge dos Santos Filho",
   "areas": [
    "Desporto"
