@@ -1,5 +1,417 @@
 [
  {
+  "nome": "José Teixeira da Silva (Zé do Telhado)",
+  "areas": [
+   "Militar"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1818",
+  "morte": "1875",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Militar",
+   "Biografia": "José Teixeira da Silva, conhecido como Zé do Telhado, nasceu em Castelões de Recesinhos, Penafiel. Serviu no Regimento de Lanceiros da Rainha e liderou depois um bando responsável por assaltos no Norte de Portugal. Preso na Cadeia da Relação do Porto, conheceu Camilo Castelo Branco, que lhe dedicou páginas das Memórias do Cárcere. Condenado ao degredo em Angola, morreu em 1875. A fama de repartir o produto dos assaltos com os pobres pertence à tradição popular.",
+   "Data de morte": "1875",
+   "Localização": "Túmulo na aldeia de Xissa, província de Malanje, Angola. Fotografia histórica no fundo Jaime de Morais, cota 07250.250.001.",
+   "Data de nascimento": "1818",
+   "Nome": "José Teixeira da Silva (Zé do Telhado)"
+  }
+ },
+ {
+  "nome": "Ladislau Estêvão da Silva Batalha",
+  "areas": [
+   "Jornalismo",
+   "Educação",
+   "Política",
+   "Escritor"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "02/08/1856",
+  "morte": "1939",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Jornalismo, Educação, Política, Escritor",
+   "Biografia": "Marinheiro, taxidermista, professor liceal autodidata, escritor e jornalista. Foi deputado socialista entre 1919 e 1921 e acolheu em casa o poeta Gomes Leal.",
+   "Data de morte": "1939",
+   "Localização": "Sepultado em Arruda dos Vinhos, segundo a Arrudateca. Campa por localizar. A fonte local regista 1936 como ano de morte, enquanto a investigação da Universidade de Lisboa indica 1939.",
+   "Data de nascimento": "02/08/1856",
+   "Nome": "Ladislau Estêvão da Silva Batalha"
+  }
+ },
+ {
+  "nome": "José António Leitão Ribeiro Santos",
+  "areas": [
+   "Política"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "19/03/1946",
+  "morte": "12/10/1972",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Política",
+   "Biografia": "Estudante de Direito e ativista estudantil, foi morto a tiro pela PIDE/DGS durante uma reunião contra a repressão no ISCEF, atual ISEG.",
+   "Data de morte": "12/10/1972",
+   "Localização": "O funeral seguiu para o Cemitério da Ajuda, em Lisboa. Falta localizar a sepultura.",
+   "Data de nascimento": "19/03/1946",
+   "Nome": "José António Leitão Ribeiro Santos"
+  }
+ },
+ {
+  "nome": "José Moreira",
+  "areas": [
+   "Política"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1912",
+  "morte": "01/1950",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Política",
+   "Biografia": "Operário vidreiro e serralheiro de Vieira de Leiria, conhecido na clandestinidade como Lino. Coordenava a rede de tipografias do PCP. Morreu sob tortura em janeiro de 1950. Segundo o Museu do Aljube, a polícia política simulou um suicídio.",
+   "Data de morte": "01/1950",
+   "Localização": "Sepultamento por confirmar.",
+   "Data de nascimento": "1912",
+   "Nome": "José Moreira"
+  }
+ },
+ {
+  "nome": "Alfredo Carneiro da Cunha",
+  "areas": [
+   "Jornalismo",
+   "Escritor",
+   "Advocacia"
+  ],
+  "cemiterios": [
+   "Cemitério Alto São João"
+  ],
+  "rotas": [],
+  "nascimento": "21/12/1863",
+  "morte": "25/11/1942",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Jornalismo, Escritor, Advocacia",
+   "Biografia": "Natural do Fundão, sucedeu a Eduardo Coelho na direção do Diário de Notícias e publicou estudos pioneiros sobre a história da imprensa portuguesa.",
+   "Data de morte": "25/11/1942",
+   "Localização": "Inumado em 26 de novembro de 1942 no Alto de São João, secção 10, sepultura 237. Constava do aviso de sepulturas abandonadas de 2019. Destino atual dos restos mortais por confirmar.",
+   "Cemitério": "Cemitério Alto São João",
+   "N de jazigo": "237",
+   "Data de nascimento": "21/12/1863",
+   "Nome": "Alfredo Carneiro da Cunha"
+  }
+ },
+ {
+  "nome": "Maria José Estanco",
+  "areas": [
+   "Arquitetura",
+   "Educação",
+   "Ativista"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "26/03/1905",
+  "morte": "1999",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Arquitetura, Educação, Ativista",
+   "Biografia": "Maria José Brito Estanco Machado da Luz, natural de Loulé, foi a primeira mulher a obter o diploma de arquitetura em Portugal, em 1942. Dedicou-se ao mobiliário e à decoração e deu aulas gratuitas de desenho e pintura a reclusos no Linhó.",
+   "Data de morte": "1999",
+   "Localização": "Morreu em Lisboa. Sepultamento por confirmar. O Arquivo Distrital de Faro indica 30 de agosto, enquanto a Ordem dos Arquitectos indica 30 de setembro.",
+   "Data de nascimento": "26/03/1905",
+   "Nome": "Maria José Estanco"
+  }
+ },
+ {
+  "nome": "Jorge de Avillez de Sousa Feio",
+  "areas": [],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1869",
+  "morte": "1901",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Biografia": "O quarto conde de Avillez importou de Paris o primeiro automóvel a circular em Portugal, um Panhard & Levassor, em 1895. Na viagem inaugural para Santiago do Cacém atropelou um burro.",
+   "Data de morte": "1901",
+   "Localização": "Jazigo da família Avillez, Cemitério Municipal de Santiago do Cacém.",
+   "Data de nascimento": "1869",
+   "Nome": "Jorge de Avillez de Sousa Feio"
+  }
+ },
+ {
+  "nome": "Francisco de Almeida Grandella",
+  "areas": [
+   "Industrial",
+   "República"
+  ],
+  "cemiterios": [
+   "Cemitério Alto São João"
+  ],
+  "rotas": [],
+  "nascimento": "1853",
+  "morte": "20/09/1934",
+  "foto": "fotos/429f3ddb5a6d8165a805fce514ad2232.png",
+  "fotos": [
+   "fotos/429f3ddb5a6d8165a805fce514ad2232.png"
+  ],
+  "detalhes": {
+   "Área": "Industrial, República",
+   "Biografia": "Começou como marçano em Lisboa e fundou os Armazéns Grandella, no Chiado. Republicano e amigo de Rafael Bordalo Pinheiro, mandou decorar a cantina dos empregados com peças do artista. Morreu no seu palacete da Foz do Arelho e foi sepultado no dia seguinte.",
+   "Data de morte": "20/09/1934",
+   "Localização": "Cemitério do Alto de São João, Lisboa. Sepultura por localizar.",
+   "Cemitério": "Cemitério Alto São João",
+   "Data de nascimento": "1853",
+   "Nome": "Francisco de Almeida Grandella"
+  }
+ },
+ {
+  "nome": "José Custódio de Faria",
+  "areas": [],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1756",
+  "morte": "20/09/1819",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Biografia": "Padre nascido em Goa, pioneiro do estudo da hipnose. Inspirou o Abade Faria de O Conde de Monte Cristo, de Alexandre Dumas.",
+   "Data de morte": "20/09/1819",
+   "Localização": "Funeral registado na paróquia de Saint-Roch, em Paris, em 21 de setembro de 1819. A inumação em Montmartre é uma hipótese.",
+   "Data de nascimento": "1756",
+   "Nome": "José Custódio de Faria"
+  }
+ },
+ {
+  "nome": "Aníbal Augusto Milhais",
+  "areas": [
+   "Militar"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "09/07/1895",
+  "morte": "1970",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Militar",
+   "Biografia": "Trabalhador agrícola de Murça conhecido como Soldado Milhões. Ajudou a cobrir a retirada de forças portuguesas e escocesas na Batalha de La Lys e foi agraciado com a Ordem Militar da Torre e Espada.",
+   "Data de morte": "1970",
+   "Localização": "Há uma lápide evocativa no Cemitério de Valongo de Milhais. Falta confirmar se assinala a campa.",
+   "Data de nascimento": "09/07/1895",
+   "Nome": "Aníbal Augusto Milhais"
+  }
+ },
+ {
+  "nome": "Vitória Pais Freire de Andrade",
+  "areas": [
+   "Educação",
+   "Feminista",
+   "Ativista",
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "20/01/1883",
+  "morte": "07/11/1930",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Educação, Feminista, Ativista, Jornalismo",
+   "Biografia": "Professora primária de Ponte de Sor, sufragista e editora de A Semeadora. Prestou assistência a militares feridos durante a Primeira Guerra Mundial e defendeu a abolição das touradas.",
+   "Data de morte": "07/11/1930",
+   "Localização": "Sepultada inicialmente no Cemitério de Benfica. Trasladada para Portalegre em novembro de 1938, segundo informação que remete para o assento de óbito. Cemitério de destino por confirmar.",
+   "Data de nascimento": "20/01/1883",
+   "Nome": "Vitória Pais Freire de Andrade"
+  }
+ },
+ {
+  "nome": "Albano de Jesus Beirão",
+  "areas": [],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "",
+  "morte": "02/08/1976",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Biografia": "Natural de Aveloso, Mêda, ficou conhecido como o Homem-Macaco pelos relatos da sua agilidade ao trepar paredes e torres. Foi observado no Hospital de Rilhafoles. Morreu no Hospital da Guarda.",
+   "Data de morte": "02/08/1976",
+   "Localização": "Aveloso é a pista para o enterro. Cemitério e campa por confirmar.",
+   "Nome": "Albano de Jesus Beirão"
+  }
+ },
+ {
+  "nome": "Ilda Puga",
+  "areas": [],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "",
+  "morte": "1993",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Biografia": "Costureira em Lisboa, serviu de modelo para uma representação da República Portuguesa. Em 1990 contou à RTP como conheceu o escultor Simões de Almeida.",
+   "Data de morte": "1993",
+   "Localização": "Uma fonte aponta para a morte num asilo em Xabregas, Lisboa. Sepultamento por confirmar.",
+   "Nome": "Ilda Puga"
+  }
+ },
+ {
+  "nome": "Alice Maud Lawrence Oram",
+  "areas": [
+   "Jornalismo",
+   "Escritor"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "",
+  "morte": "1948",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Jornalismo, Escritor",
+   "Biografia": "Filha dos proprietários do Lawrence’s Hotel, em Sintra. Jornalista, poeta e tradutora, noticiou a Implantação da República para o Daily Mail. Em 1916 fez uma reportagem a bordo de um submarino com Virgínia Quaresma.",
+   "Data de morte": "1948",
+   "Localização": "Cemitério Britânico de Lisboa, campa de família perto do monumento a Henry Fielding.",
+   "Nome": "Alice Maud Lawrence Oram"
+  }
+ },
+ {
+  "nome": "Francisco Leite Bastos",
+  "areas": [
+   "Jornalismo",
+   "Escritor"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "17/09/1841",
+  "morte": "05/12/1886",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Jornalismo, Escritor",
+   "Biografia": "Jornalista, dramaturgo e pioneiro do romance policial português. Escreveu O Crime do Corregedor, publicado em O Occidente, e O Crime de Matos Lobo.",
+   "Data de morte": "05/12/1886",
+   "Localização": "Morreu em Lisboa. Sepultura por localizar.",
+   "Data de nascimento": "17/09/1841",
+   "Nome": "Francisco Leite Bastos"
+  }
+ },
+ {
+  "nome": "António Alves de Amorim",
+  "areas": [
+   "Industrial"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1832",
+  "morte": "1922",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Industrial",
+   "Biografia": "Abriu em 1870, no cais de Vila Nova de Gaia, uma oficina de produção manual de rolhas para barris de vinho do Porto. A atividade deu origem à atual Corticeira Amorim.",
+   "Data de morte": "1922",
+   "Localização": "Sepultamento por confirmar.",
+   "Data de nascimento": "1832",
+   "Nome": "António Alves de Amorim"
+  }
+ },
+ {
+  "nome": "Gaspar Silva",
+  "areas": [],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "14/08/1835",
+  "morte": "1915",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Biografia": "Natural da Ribeira Seca, ilha de São Jorge, emigrou para o Havai e estabeleceu-se em Honolulu. De regresso à terra natal, financiou melhoramentos públicos e ajudou famílias necessitadas.",
+   "Data de morte": "1915",
+   "Localização": "Jazigo da família identificado no Cemitério da Ribeira Seca. Inumação individual por confirmar.",
+   "Data de nascimento": "14/08/1835",
+   "Nome": "Gaspar Silva"
+  }
+ },
+ {
+  "nome": "Manuel António de Vasconcelos",
+  "areas": [
+   "Jornalismo",
+   "Política"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "",
+  "morte": "10/10/1844",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Jornalismo, Política",
+   "Biografia": "Natural do Pilar da Bretanha, São Miguel, foi deputado liberal e fundou com o irmão José Maria o Açoriano Oriental, publicado pela primeira vez em 18 de abril de 1835. Escreveu o editorial de estreia.",
+   "Data de morte": "10/10/1844",
+   "Localização": "Inumado no Cemitério de Rabo de Peixe, onde a mulher foi sepultada junto dele em 1891. Jazigo por localizar.",
+   "Nome": "Manuel António de Vasconcelos"
+  }
+ },
+ {
+  "nome": "José Carlos Megre",
+  "areas": [
+   "Jornalismo",
+   "Educação",
+   "Política"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "11/05/1939",
+  "morte": "30/10/2023",
+  "foto": "fotos/429f3ddb5a6d818991f1d3ce63b7051c.jpg",
+  "fotos": [
+   "fotos/429f3ddb5a6d818991f1d3ce63b7051c.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo, Educação, Política",
+   "Biografia": "José Carlos Sena Belo Megre nasceu em Lisboa a 11 de maio de 1939. Licenciou-se em Filosofia na Faculdade de Letras da Universidade de Lisboa e foi professor do ensino secundário. Foi secretário da direção do Centro Nacional de Cultura e chefiou a redação do jornal universitário católico Encontro. Assinou o Manifesto dos 101 e candidatou-se pela Comissão Eleitoral de Unidade Democrática (CEUD) em Lisboa, nas legislativas de 1969. Na RTP, moderou com Joaquim Letria o debate entre Mário Soares e Álvaro Cunhal de 6 de novembro de 1975 e entrevistou Nicolae Ceaușescu nesse mesmo ano. Dirigiu a delegação do ICEP em Argel, trabalhou na Câmara Municipal de Lisboa com Jorge Sampaio e colaborou na Lisboa 94, Capital Europeia da Cultura. Morreu em outubro de 2023, aos 84 anos.",
+   "Data de morte": "30/10/2023",
+   "Localização": "Incerta. Sepultamento por confirmar.",
+   "Data de nascimento": "11/05/1939",
+   "Nome": "José Carlos Megre"
+  }
+ },
+ {
+  "nome": "José Pedro Salema",
+  "areas": [],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "Incerto",
+  "morte": "29/11/2026",
+  "foto": "fotos/428f3ddb5a6d81a399bce8a2bd78bee1.jpg",
+  "fotos": [
+   "fotos/428f3ddb5a6d81a399bce8a2bd78bee1.jpg"
+  ],
+  "detalhes": {
+   "Biografia": "Engenheiro agrónomo e gestor português, licenciado pelo Instituto Superior de Agronomia. Fundou e geriu a Agrogestão e presidiu ao conselho de administração da Empresa de Desenvolvimento e Infraestruturas do Alqueva (EDIA) desde 2013. O seu trabalho esteve ligado à expansão do regadio de Alqueva e à gestão dos recursos hídricos no Alentejo. O seu percurso público está documentado em entrevistas anteriores ao falecimento.",
+   "Data de morte": "29/11/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Área: Agronomia, gestão pública e recursos hídricos. Óbito e anúncio público em 29/11/2026, aos 53 anos. Data exata de nascimento: Incerto. Cemitério, localização de sepultura e número de jazigo: Incerto, sem confirmação nas fontes consultadas. Cerimónias na Basílica da Estrela em 30/11 e 01/12/2026; o local das cerimónias não comprova sepultamento na basílica. Fotografia: Hugo Amaral/ECO, publicada em cobertura anterior ao óbito.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "Incerto",
+   "Nome": "José Pedro Salema"
+  }
+ },
+ {
   "nome": "Roberto Alves Machado Guedes",
   "areas": [
    "Industrial"
