@@ -1,5 +1,26 @@
 [
  {
+  "nome": "José Joaquim Delgado Domingos",
+  "areas": [
+   "Engenharia",
+   "Educação"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "junho de 1935",
+  "morte": "05/07/2014",
+  "foto": "",
+  "fotos": [],
+  "detalhes": {
+   "Área": "Engenharia, Educação",
+   "Biografia": "Engenheiro mecânico e professor catedrático do Instituto Superior Técnico desde 1965. Natural de Castelo Branco, dedicou-se à investigação em energia, termodinâmica e ambiente. Participou na comissão instaladora da Universidade Nova de Lisboa.",
+   "Data de morte": "05/07/2014",
+   "Informação extra": "Fonte: Assembleia da República, Voto de Pesar n.º 206/2014, de 24 de julho de 2014.",
+   "Data de nascimento": "junho de 1935",
+   "Nome": "José Joaquim Delgado Domingos"
+  }
+ },
+ {
   "nome": "José Teixeira da Silva (Zé do Telhado)",
   "areas": [
    "Militar"
