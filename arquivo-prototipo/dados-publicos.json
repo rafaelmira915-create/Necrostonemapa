@@ -1,5 +1,33 @@
 [
  {
+  "nome": "Rogério Mota Abrantes",
+  "areas": [
+   "Política"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "20/05/1947",
+  "morte": "04/12/2026",
+  "foto": "fotos/42df3ddb5a6d8175979cfd4fb1e44256.jpg",
+  "fotos": [
+   "fotos/42df3ddb5a6d8175979cfd4fb1e44256.jpg"
+  ],
+  "detalhes": {
+   "Área": "Política",
+   "Biografia": "Autarca e empresário português, natural de Parada, no concelho de Carregal do Sal. Presidiu à Câmara Municipal de Carregal do Sal entre 2013 e 2021 e à Assembleia Municipal. Assumiu a liderança interina da Comunidade Intermunicipal Viseu Dão Lafões no final de 2017 e foi eleito presidente do respetivo Conselho Intermunicipal em fevereiro de 2019. Exerceu também funções de comandante e dirigente dos Bombeiros Voluntários de Carregal do Sal. Faleceu em 4 de dezembro de 2026, aos 79 anos.",
+   "Data de morte": "04/12/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Anúncio: 04/12/2026. Óbito: 04/12/2026. Notoriedade anterior documentada no DN de 01/02/2019 sobre a eleição para a CIM. Fotografia publicada pela CentroTV e carregada como ficheiro. Cemitério, localização e número de jazigo: Incerto; não encontrada confirmação pública verificável. Nome abreviado: Rogério Abrantes. Pesquisas no arquivo sem correspondência da mesma pessoa.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Revisão Braamcamp": "Não",
+   "Data de nascimento": "20/05/1947",
+   "Nome": "Rogério Mota Abrantes"
+  }
+ },
+ {
   "nome": "José Augusto Marques",
   "areas": [
    "Jornalismo",
