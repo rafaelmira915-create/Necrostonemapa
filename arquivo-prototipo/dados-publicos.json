@@ -1,5 +1,34 @@
 [
  {
+  "nome": "Filipe de Jesus Pinhal",
+  "areas": [
+   "Empresário",
+   "Escritor"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "1946 (dia e mês: Incerto)",
+  "morte": "06/12/2026",
+  "foto": "fotos/42ef3ddb5a6d813b810ae5530959f118.jpg",
+  "fotos": [
+   "fotos/42ef3ddb5a6d813b810ae5530959f118.jpg"
+  ],
+  "detalhes": {
+   "Área": "Empresário, Escritor",
+   "Biografia": "Gestor bancário e autor português, conhecido publicamente como Filipe Pinhal. Nasceu em Sesimbra, em 1946, e licenciou-se em Finanças. Exerceu funções no Banco da Agricultura, no Montepio Geral e na Caixa Geral de Depósitos. No Banco Comercial Português, foi administrador, vice-presidente e presidente executivo, tendo ocupado este último cargo entre 31 de agosto de 2007 e 15 de janeiro de 2008. Esteve associado à criação da Nova Rede e da marca Millennium. Publicou livros sobre economia, sociedade e o seu percurso na banca. Faleceu na madrugada de 6 de dezembro de 2026, aos 80 anos.",
+   "Data de morte": "06/12/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Nome público: Filipe Pinhal; nome completo confirmado em documentação institucional do BCP. Óbito e anúncio: 06/12/2026. Dia e mês de nascimento: Incerto; apenas 1946 verificado. Cemitério, localização e jazigo: Incerto, sem confirmação pública encontrada. Fotografia publicada pelo DN em entrevista de 12/11/2024, carregada como ficheiro. Pesquisadas variantes Filipe Pinhal e Filipe de Jesus Pinhal sem correspondência da mesma pessoa.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Revisão Braamcamp": "Não",
+   "Data de nascimento": "1946 (dia e mês: Incerto)",
+   "Nome": "Filipe de Jesus Pinhal"
+  }
+ },
+ {
   "nome": "Rogério Mota Abrantes",
   "areas": [
    "Política"
