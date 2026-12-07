@@ -117,6 +117,7 @@ def public_value(prop):
 def details(properties):
     output={}
     for key,prop in properties.items():
+        if key.strip().casefold()=="revisão braamcamp":continue
         if prop.get("type") in ("created_by","last_edited_by","people","formula","rollup","relation","unique_id","created_time","last_edited_time","verification","button"):continue
         value=public_value(prop)
         if value:output[key.strip()]=value
