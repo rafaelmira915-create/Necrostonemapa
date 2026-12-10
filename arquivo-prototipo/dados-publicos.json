@@ -1,5 +1,33 @@
 [
  {
+  "nome": "Júlia Ramalho",
+  "areas": [
+   "Artes",
+   "Escultura"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "03/05/1946",
+  "morte": "07/12/2026",
+  "foto": "fotos/431f3ddb5a6d811e90b1d20378019e64.jpg",
+  "fotos": [
+   "fotos/431f3ddb5a6d811e90b1d20378019e64.jpg"
+  ],
+  "detalhes": {
+   "Área": "Artes, Escultura",
+   "Biografia": "Ceramista portuguesa e referência do Figurado de Barcelos, nascida em Galegos São Martinho. De nome civil Maria Júlia Oliveira da Mota, aprendeu a trabalhar o barro com a avó, Rosa Ramalho, ainda em criança. Desenvolveu uma obra própria de figuras fantásticas e religiosas, reconhecida pelo vidrado em tons de mel. Recebeu o Prémio Carreira do Município de Barcelos em 2012 e a Medalha de Honra da Cidade em 2017. Faleceu em 7 de dezembro de 2026, aos 80 anos.",
+   "Data de morte": "07/12/2026",
+   "Localização": "Sepultamento anunciado para o Cemitério de Galegos São Martinho, Barcelos, após funeral em 10/12/2026 às 15h00. Ato ainda previsto; sepultura exata: Incerto.",
+   "Informação extra": "Nome civil: Maria Júlia Oliveira da Mota; nome artístico: Júlia Ramalho. Óbito: 07/12/2026. Anúncio localizado: 08/12/2026. Funeral e inumação previstos para 10/12/2026, não tratados como realizados. Cemitério mantido como Incerto até confirmação da inumação; destino anunciado na localização. Número de jazigo: Incerto. Fotografia do Município de Barcelos carregada como ficheiro. Notoriedade anterior comprovada pela biografia e entrevista Arte Popular Portuguesa, anteriores ao óbito.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "03/05/1946",
+   "Nome": "Júlia Ramalho"
+  }
+ },
+ {
   "nome": "Joaquim António Machado Caetano",
   "areas": [
    "Medicina",
@@ -111,7 +139,7 @@
   }
  },
  {
-  "nome": "Fernand'Eanes",
+  "nome": "Fernão Eanes",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -120,8 +148,9 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Oficial dos Contos nomeado para o cargo de escrivão na mesma passagem em que João Martins é nomeado contador. Braamcamp Freire regista o nome na forma «Fernand’Eanes» e identifica-o no índice como oficial dos Contos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, p. 384, linha 21963 e índice, linha 29102 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3110. Identidade a confirmar.",
-   "Nome": "Fernand'Eanes"
+   "Nome": "Fernão Eanes"
   }
  },
  {
@@ -148,7 +177,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3107. Identidade a confirmar.\nBraamcamp Freire, Livro II, Andradas, linha 2471. Identidade a confirmar.\n\nNo Livro II, Almeidas, linhas 17500–17504 da transcrição digital, surge Fernão Álvares de Almeida, comendador de Juromenha na Ordem de Avis e veador do mestre de Avis. A referência importada dos Andradas permanece por identificar. A forma abreviada do nome é insuficiente para reunir as duas menções.",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3107. Identidade a confirmar.\nBraamcamp Freire, Livro II, Andradas, linha 2471. Identidade a confirmar.\n\nNo Livro II, Almeidas, linhas 17500–17504 da transcrição digital, surge Fernão Álvares de Almeida, comendador de Juromenha na Ordem de Avis e veador do mestre de Avis. A forma abreviada do nome é insuficiente para reunir as duas menções.\n\nA menção dos Andradas corresponde a Fernão Álvares de Andrada, escrivão da Fazenda e tesoureiro-mor de D. João III, casado com Isabel de Paiva. Livro II, Andradas, linhas 15475–15482. Esta passagem e a dos Almeidas (linhas 17500–17504 e 20050–20057) identificam duas pessoas distintas.",
    "Nome": "Fernand'Alvares"
   }
  },
@@ -385,7 +414,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3656.\nBraamcamp Freire, Livro II, Almeidas, linha 3264.\n\nEdifício religioso de Santarém. A passagem dos Almeidas menciona a ábside da igreja de São João de Alporão ao descrever o percurso da travessa da Judiaria.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 19385–19389 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3656.\nBraamcamp Freire, Livro II, Almeidas, linha 3264.\n\nEdifício religioso de Santarém. A passagem dos Almeidas menciona a ábside da igreja de São João de Alporão ao descrever o percurso da travessa da Judiaria.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 19385–19389 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt\n\nRevisão Braamcamp — a passagem refere a abside de São João de Alporão, em Santarém, e o índice inclui a referência na entrada de Santarém. O nome da ficha ficou truncado na importação. Livro II, «Almeidas», p. 334, linha 19387, e índice, linha 35267. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "João de Alporão"
   }
  },
@@ -502,8 +531,8 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Biografia": "Filho de Gil Gonçalves Magro e irmão de Maria Gil Magra, casada com Fernão de Almeida. Sucedeu a Francisco Portocarreiro como capitão e anadel-mor dos besteiros da câmara de D. João II por carta de 20 de abril de 1491. D. Manuel confirmou-lhe o cargo em 18 de janeiro de 1497.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3494.\nBraamcamp Freire, Livro I, Vasconcelos, linha 3034.",
+   "Biografia": "Filho de Gil Gonçalves Magro e irmão de Maria Gil Magra, casada com Fernão de Almeida. Sucedeu a Francisco Portocarreiro como capitão e anadel-mor dos besteiros da câmara de D. João II por carta de 20 de abril de 1491. D. Manuel confirmou-lhe o cargo em 18 de janeiro de 1497. Foi também recebedor do tesouro de D. João II. Braamcamp Freire usa a forma «Rui Gil» ao referir mandados que lhe foram dirigidos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 18390–18406 e 18455–18459 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3494.\nBraamcamp Freire, Livro I, Vasconcelos, linha 3034.\nBraamcamp Freire, Livro II, Almeidas, linha 3493. Variante abreviada «Rui Gil».",
    "Nome": "Rui Gil Magro"
   }
  },
@@ -560,6 +589,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pêro de Paiva foi escrivão. Braamcamp Freire identifica-o com esse ofício no índice onomástico. A p. 327 transcreve uma carta de tença a Gonçalo Pires, lavrada por Pêro de Paiva e dada em Toro a 3 de abril de 1476.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 327, linhas 19022–19035 da transcrição digital, e índice onomástico, entrada «Pero de Paiva». https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3471.",
    "Nome": "Pero de Paiva"
   }
@@ -589,6 +619,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Beneficiário de uma carta de doação de Lavar, citada por Braamcamp Freire numa nota do capítulo dos Almeidas, com remissão para o fólio 114 verso.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linha 16996 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3449.",
    "Nome": "Pedro Afonso de Lagela"
   }
@@ -603,7 +634,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3456.",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3456.\n\nProvável truncagem do topónimo São Pedro do Sul. Braamcamp Freire menciona a localidade como termo de Mossâmedes e como residência de Sebastião Rodrigues. Livro II, Almeidas, pp. 325 e 410, linhas 18890 e 23320 da transcrição digital. Falta confirmar qual das passagens originou a linha 3456 da importação.",
    "Nome": "Pedro do Sul"
   }
  },
@@ -704,6 +735,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rui Gil Magro é referido no capítulo dos Almeidas como irmão da mulher de Fernão de Almeida. Exerceu os cargos de capitão e anadel-mor dos besteiros da câmara e de recebedor do tesouro de D. João II. Braamcamp usa também a forma abreviada Rui Gil ao citar os mandados que lhe foram dirigidos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, linhas 18390–18406 e 18455–18459 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3493.",
    "Nome": "Rui Gil"
   }
@@ -969,6 +1001,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pai de Isabel da Azambuja, casada com o escudeiro Duarte de Almeida, antigo criado de D. Pedro de Aragão. Uma carta de perdão concedida a Duarte em Santarém, a 9 de julho de 1491, refere que Pedro o acusara de lhe roubar uma taça.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 337, nota 3, linhas 19563–19570 da transcrição digital. Chancelaria de D. João II, liv. 10, fl. 154. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3450.",
    "Nome": "Pedro Anes da Azambuja"
   }
@@ -1028,7 +1061,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3582.",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3582.\n\nTopónimos. A passagem identifica Vila Viçosa e Juromenha como comendas de Fernão Álvares de Almeida na Ordem de Avis. Livro II, Almeidas, linhas 20050–20057 da transcrição digital.\n\nRevisão Braamcamp — topónimos importados como pessoa. A expressão designa dois lugares incluídos no título de comendador. Fonte — Brasões da Sala de Sintra, Livro II, «Almeidas», linha 20056 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Vila Viçosa e Juromenha"
   }
  },
@@ -1159,7 +1192,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3573.\n\nDois topónimos que surgem juntos numa referência à carta de doação a Afonso Rodrigues de Magalhães.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, linhas 16940 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3573.\n\nDois topónimos que surgem juntos numa referência à carta de doação a Afonso Rodrigues de Magalhães.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, linhas 16940 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt\n\nRevisão Braamcamp — topónimos importados como pessoa. A expressão designa dois lugares abrangidos por uma doação a Afonso Rodrigues de Magalhães. Fonte — Brasões da Sala de Sintra, Livro II, linha 16940 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Vila Chan e Lalim"
   }
  },
@@ -1217,6 +1250,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Autor de Monumentos e lendas de Santarém, obra citada por Braamcamp Freire no capítulo dos Almeidas. O índice do Livro II remete para a p. 407.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, linhas 26761–26762 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3593.",
    "Nome": "Zeferino Brandão"
   }
@@ -1495,6 +1529,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Escudeiro que comprou a Marina Gonçalves uma quarta de cavalaria foreira do rei em Freixeosa Alta, no julgado de Azurara. Segundo o depoimento de João Domingues de Cuia Alta nas Inquirições de 1258, a compra ocorreu no reinado de D. Sancho II. À data do depoimento, o bem estava na posse de Estêvão Eanes, filho de João Fernandes de Almeida.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 17771–17777 da transcrição digital. Inquirições de D. Afonso III, livro I, fólio 33 verso. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3545.",
    "Nome": "Sueiro Menendis"
   }
@@ -1558,7 +1593,7 @@
   }
  },
  {
-  "nome": "Sancha P\"ernandes de Almeida",
+  "nome": "Sancha Fernandes de Almeida",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -1567,8 +1602,9 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Sancha Fernandes de Almeida, solteira, foi mãe de Fernão Eanes de Almeida, filho do clérigo João Fernandes. O filho foi legitimado por carta dada em Viseu a 27 de julho de 1377, que o habilitou a herdar dos pais e parentes. A ligação proposta por Braamcamp Freire entre Sancha e Duarte de Almeida, o Decepado, é conjectural.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 321, linhas 18698–18715 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3518.",
-   "Nome": "Sancha P\"ernandes de Almeida"
+   "Nome": "Sancha Fernandes de Almeida"
   }
  },
  {
@@ -1698,6 +1734,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Recebeu por doação os direitos reais do Sabugal, segundo a carta de chancelaria citada por Braamcamp Freire.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, nota 2, linhas 16990–16992 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3506.",
    "Nome": "Rui Vasques de Cidade"
   }
@@ -1849,7 +1886,7 @@
   }
  },
  {
-  "nome": "Simão Vas de Castello Branco",
+  "nome": "Simão Vaz de Castelo Branco",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -1858,8 +1895,9 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3542.",
-   "Nome": "Simão Vas de Castello Branco"
+   "Biografia": "Bisneto de Martim Lourenço de Almeida, reposteiro-mor de D. João I, e de Leonor Vasques de Castelo Branco. A inscrição transcrita por Braamcamp Freire identifica também, entre os seus ascendentes, Martim Vasques de Castelo Branco, monteiro-mor. Fonte — Brasões da Sala de Sintra, Livro II, «Almeidas», nota 2, linhas 18033–18038.\n\nNa p. 315, é referido como irmão do pai do instituidor da capela da Paia. O índice remete as duas menções para a mesma entrada (pp. 308 e 315, linhas 18377–18381 e 27491 da transcrição digital). https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3542.\nBraamcamp Freire, Livro II, Almeidas, linha 3543.",
+   "Nome": "Simão Vaz de Castelo Branco"
   }
  },
  {
@@ -1872,6 +1910,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "A ficha reúne referências que exigem distinguir homónimos. No capítulo «Melos», Rui Lopes é apresentado como cavaleiro de Lisboa e pai de Inês de Brito. O índice do Livro I regista também um doutor chamado Rui Lopes, referido na p. 190. A identificação da referência dos Almeidas fica em aberto.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Melos», p. 410, linhas 19494–19498 e índice, linhas 37557–37559 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3497.\nBraamcamp Freire, Livro I, Melos, linha 3901.\nBraamcamp Freire, Livro I, Cunhas, linha 1272.",
    "Nome": "Rui Lopes"
   }
@@ -1892,7 +1931,7 @@
   }
  },
  {
-  "nome": "Simão Gonçalves da Càmarcx",
+  "nome": "Simão Gonçalves da Câmara",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -1901,8 +1940,9 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Capitão da ilha da Madeira e primeiro conde da Calheta. Casou com Isabel de Mendonça e foi pai de Leonor de Mendonça, mulher de João de Almeida. Estes dados constam do epitáfio de Leonor transcrito por Braamcamp Freire. Fonte — Brasões da Sala de Sintra, Livro II, «Almeidas», p. 359, linhas 20690–20697, e índice, linhas 26901–26905. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3539.",
-   "Nome": "Simão Gonçalves da Càmarcx"
+   "Nome": "Simão Gonçalves da Câmara"
   }
  },
  {
@@ -2017,6 +2057,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi inquisidor-geral. Braamcamp Freire refere uma carta sua datada de Almeirim, a 10 de maio de 1570, entregue dois dias depois à Mesa por um capelão. Fonte — Brasões da Sala de Sintra, Livro II, «Almeidas», p. 318, linhas 18544–18547 e índice, linha 34792. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3535.",
    "Nome": "Simão de Sá Pereira"
   }
@@ -2951,6 +2992,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi monteiro-mor do reino e pai de Leonor Vasques de Castelo Branco, mulher de Martim Lourenço de Almeida. É referido na inscrição de Simão Vaz de Castelo Branco transcrita por Braamcamp Freire. Fonte — Brasões da Sala de Sintra, Livro II, «Almeidas», nota 2, linhas 18033–18035. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3398.",
    "Nome": "Martim Vasques de Castello Branco"
   }
@@ -4158,6 +4200,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "É referido como possível filho de Martim de Almeida. Braamcamp Freire regista que uma tradição lhe atribuía a ascendência dos Almeidas Castelo Brancos dos coutos do Louriçal, enquanto outra a atribuía a Simão Vaz de Castelo Branco no contexto da disputa pela capela da Paia. Fonte — Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 315, linhas 18377–18381. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3327.",
    "Nome": "Lopo Vaz de Almeida"
   }
@@ -7985,7 +8028,8 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2973.",
+   "Biografia": "Filha de Martim Vasques de Castelo Branco, monteiro-mor do reino, e mulher de Martim Lourenço de Almeida, reposteiro-mor de D. João I. A inscrição transcrita por Braamcamp Freire identifica Leonor e o marido como bisavós de Simão Vaz de Castelo Branco.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 308, nota 2, linhas 18033–18035 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linhas 2973 e 2972 da importação. Variante na ficha duplicada: D. Leonor Vasques de Castello Branco (42bf3ddb-5a6d-81e9-964d-ff4fafb0b08a).",
    "Nome": "D. Leonor Vasques de Castelo Branco"
   }
  },
@@ -8919,6 +8963,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Administrou o morgado da Paia na sequência de seu pai, João Freire de Almeida Castelo Branco. Casou com Sebastião de Freitas de Macedo, provedor dos Contos do Reino.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 18588–18592 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2876.",
    "Nome": "D. Feliciana Josefa de Almeida Castelo Branco"
   }
@@ -9246,6 +9291,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Martim de Almeida, senhor da quinta da Paia, e mulher do licenciado Pedro de Gouveia. O pai nomeou-a administradora da capela de Lourenço Martins do Avelar. O índice distingue-a de Beatris de Almeida, senhora da quinta do Vinho. Fonte — Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 315, linhas 18373–18375, e índice, linhas 24852–24862. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2774.",
    "Nome": "Brites ou Beatris de Almeida"
   }
@@ -9832,6 +9878,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Administrou o morgado da Paia. Morreu por volta de 1780 sem deixar filhos. O morgado passou à sua prima Ana Clemência de Almeida Castelo Branco.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 18591–18597 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2734.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 92.",
    "Nome": "António José de Almeida Castelo Branco"
   }
@@ -10644,6 +10691,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Diogo Fernandes de Almeida Castelo Branco. Foi a nona e última administradora do morgado da Paia. Uma sentença de 24 de janeiro de 1801 retirou-lhe o vínculo e foi confirmada pela Relação em 1812. Morreu solteira na Paia, em 20 de setembro de 1806.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 18593–18602 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2825.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 242.",
    "Nome": "D. Ana Clemência de Almeida Castelo Branco"
   }
@@ -48505,7 +48553,7 @@
   }
  },
  {
-  "nome": "D. ^aria Ponce",
+  "nome": "D. Maria Ponce",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -48515,7 +48563,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3226.",
-   "Nome": "D. ^aria Ponce"
+   "Nome": "D. Maria Ponce"
   }
  },
  {
@@ -50328,7 +50376,7 @@
   }
  },
  {
-  "nome": "P.^ António Cordeiro",
+  "nome": "António Cordeiro",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -50338,7 +50386,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2987.",
-   "Nome": "P.^ António Cordeiro"
+   "Nome": "António Cordeiro"
   }
  },
  {
@@ -52331,7 +52379,7 @@
   }
  },
  {
-  "nome": "D. José Francisco Machado de Mendoça Eça Castro Vasconcelos *e Magalhães",
+  "nome": "D. José Francisco Machado de Mendoça Eça Castro Vasconcelos e Magalhães",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -52341,7 +52389,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2697.",
-   "Nome": "D. José Francisco Machado de Mendoça Eça Castro Vasconcelos *e Magalhães"
+   "Nome": "D. José Francisco Machado de Mendoça Eça Castro Vasconcelos e Magalhães"
   }
  },
  {
@@ -65933,7 +65981,7 @@
   }
  },
  {
-  "nome": "F^ernão Vasques da Cunha",
+  "nome": "Fernão Vasques da Cunha",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -65943,7 +65991,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1039.",
-   "Nome": "F^ernão Vasques da Cunha"
+   "Nome": "Fernão Vasques da Cunha"
   }
  },
  {
@@ -69065,7 +69113,7 @@
   }
  },
  {
-  "nome": "D. P^nncisco de Meneses",
+  "nome": "D. Francisco de Meneses",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -69075,7 +69123,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 543.",
-   "Nome": "D. P^nncisco de Meneses"
+   "Nome": "D. Francisco de Meneses"
   }
  },
  {
@@ -69993,7 +70041,7 @@
   }
  },
  {
-  "nome": "P.^ Henrique Flore^",
+  "nome": "Henrique Flórez",
   "areas": [],
   "cemiterios": [],
   "rotas": [],
@@ -70003,7 +70051,7 @@
   "fotos": [],
   "detalhes": {
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 631.",
-   "Nome": "P.^ Henrique Flore^"
+   "Nome": "Henrique Flórez"
   }
  },
  {
@@ -109637,8 +109685,10 @@
   "rotas": [],
   "nascimento": "1903-02-25",
   "morte": "1987-01-06",
-  "foto": "",
-  "fotos": [],
+  "foto": "fotos/408f3ddb5a6d81f99683c072ff390a48.jpg",
+  "fotos": [
+   "fotos/408f3ddb5a6d81f99683c072ff390a48.jpg"
+  ],
   "detalhes": {
    "Área": "Escritor, Jornalismo, Historiador",
    "Biografia": "João Gaspar Simões (Figueira da Foz, 25 de fevereiro de 1903 – Lisboa, 6 de janeiro de 1987) foi escritor, ensaísta, crítico e historiador literário português. Cofundou a revista Tríptico (1924) e a revista Presença (1927), decisiva para a divulgação do modernismo português. Foi crítico literário em vários jornais, trabalhou na Imprensa Nacional e destacou-se pelos estudos sobre Fernando Pessoa, incluindo Vida e Obra de Fernando Pessoa (1950). Publicou também ensaios, romances e obras de história literária.",
