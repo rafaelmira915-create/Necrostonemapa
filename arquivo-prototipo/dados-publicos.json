@@ -1,5 +1,569 @@
 [
  {
+  "nome": "Pedro André Branco Lemos",
+  "areas": [
+   "Artes"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "Incerto",
+  "morte": "09/12/2026",
+  "foto": "fotos/432f3ddb5a6d81d9b968d411f3322387.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81d9b968d411f3322387.jpg"
+  ],
+  "detalhes": {
+   "Área": "Artes",
+   "Biografia": "Artista e construtor português de Agilde, no concelho de Celorico de Basto, conhecido como Pedro Lemos e André das Casinhas. Criou uma aldeia em miniatura numa encosta da freguesia, projeto iniciado na infância e composto por dezenas de edifícios, incluindo réplicas do Hospital de Fafe e do Mosteiro de São Gonçalo de Amarante. A sua obra tornou-se uma atração visitada por pessoas de várias regiões, estando documentada em reportagens anteriores ao seu falecimento, nomeadamente em 2019. Faleceu em 9 de dezembro de 2026, aos 40 anos.",
+   "Data de morte": "09/12/2026",
+   "Localização": "Inumação anunciada para o Cemitério de Agilde, após funeral na Igreja Paroquial em 11/12/2026 às 10h30. Realização ainda por confirmar; sepultura exata: Incerto.",
+   "Informação extra": "Óbito: 09/12/2026. Anúncio localizado: 10/12/2026. Nascimento exato: Incerto; não deduzido da idade. Notoriedade anterior comprovada pela reportagem O Minho de 19/11/2019, centrada no artista e na sua obra. Variantes: Pedro Lemos e André das Casinhas. Fotografia Fernando André Silva / O Minho, carregada como ficheiro. Inumação prevista para 11/12/2026, não confirmada como realizada.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "Incerto",
+   "Nome": "Pedro André Branco Lemos"
+  }
+ },
+ {
+  "nome": "Gil Salgueiro Nave",
+  "areas": [
+   "Teatro",
+   "Música"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "03/02/1955",
+  "morte": "09/12/2026",
+  "foto": "fotos/432f3ddb5a6d8199a022d84f7a855d07.png",
+  "fotos": [
+   "fotos/432f3ddb5a6d8199a022d84f7a855d07.png"
+  ],
+  "detalhes": {
+   "Área": "Teatro, Música",
+   "Biografia": "Ator, encenador, músico e marionetista português, natural de Belmonte. Foi fundador e diretor artístico do Teatro das Beiras e desenvolveu uma parte importante da sua carreira no Centro Dramático de Évora. Ingressou em 1979 na Escola de Formação Teatral do Centro de Cultura de Évora e participou no trabalho de recuperação e apresentação dos Bonecos de Santo Aleixo. A sua atividade incluiu interpretação, encenação e criação musical para numerosos espetáculos, com particular ligação à descentralização teatral. Faleceu em 9 de dezembro de 2026, aos 71 anos.",
+   "Data de morte": "09/12/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Variante pública: Gil Nave. Óbito: 09/12/2026; anúncio localizado na Diana FM em 09/12/2026, seguido de notícias em 10/12. Cemitério, localização e jazigo: Incerto; não encontrada confirmação pública verificável. Notoriedade anterior documentada na CETbase e em entrevista de 2006. Não confundir com Joaquim Gil Nave, sociólogo. Fotografia publicada por A Bola, crédito D.R., carregada como ficheiro.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "03/02/1955",
+   "Nome": "Gil Salgueiro Nave"
+  }
+ },
+ {
+  "nome": "Augusto de Castro",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1883",
+  "morte": "1971",
+  "foto": "fotos/432f3ddb5a6d8108a2c4f26d9b4fa1c3.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d8108a2c4f26d9b4fa1c3.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Augusto de Castro de Sampaio Corte-Real foi jornalista, jurista e deputado. Trabalhou na Folha da Noite, no Jornal do Comércio e em O Século, onde escreveu a coluna Fumo do meu cigarro.",
+   "Data de morte": "1971",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1883",
+   "Nome": "Augusto de Castro"
+  }
+ },
+ {
+  "nome": "Mário Neves",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1912",
+  "morte": "1999",
+  "foto": "fotos/432f3ddb5a6d810fa7a3cb5c098b9070.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d810fa7a3cb5c098b9070.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Repórter do Diário de Lisboa, ficou conhecido pelas reportagens sobre o massacre de Badajoz em 1936. Cofundou a revista Ver e Crer e, após o 25 de Abril, foi embaixador de Portugal em Moscovo.",
+   "Data de morte": "1999",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1912",
+   "Nome": "Mário Neves"
+  }
+ },
+ {
+  "nome": "Joaquim Letria",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1943",
+  "morte": "2026-10-16",
+  "foto": "fotos/432f3ddb5a6d8115ba09f64332418483.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d8115ba09f64332418483.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e apresentador. Começou no Diário de Lisboa, trabalhou na Associated Press e na BBC e assumiu funções de informação na RTP depois do 25 de Abril.",
+   "Data de morte": "2026-10-16",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nÓbito: https://www.rtp.pt/noticias/cultura/morreu-aos-82-anos-o-jornalista-joaquim-letria_n1772084",
+   "Data de nascimento": "1943",
+   "Nome": "Joaquim Letria"
+  }
+ },
+ {
+  "nome": "Urbano Carrasco",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1921",
+  "morte": "1982",
+  "foto": "fotos/432f3ddb5a6d812baad2e4e34864be2c.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d812baad2e4e34864be2c.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Repórter do Diário Popular durante cerca de quatro décadas. Cobriu a erupção dos Capelinhos e o terramoto de Agadir. Recebeu em 1960 o Prémio Artur Portela de reportagem.",
+   "Data de morte": "1982",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1921",
+   "Nome": "Urbano Carrasco"
+  }
+ },
+ {
+  "nome": "Manuel Pacheco de Miranda",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1907",
+  "morte": "1999",
+  "foto": "fotos/432f3ddb5a6d8140b582c47b21bff2fe.png",
+  "fotos": [
+   "fotos/432f3ddb5a6d8140b582c47b21bff2fe.png"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e coproprietário do Jornal de Notícias, que dirigiu de julho de 1942 a junho de 1978. Reforçou a ligação editorial do diário ao Porto e ao Norte e dirigiu-o durante a transição posterior ao 25 de Abril.",
+   "Data de morte": "1999",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nImagem do programa Os Anos Não Contam dedicado a Manuel Pacheco de Miranda, RTP 2, 21 de março de 1987. https://arquivos.rtp.pt/conteudos/manuel-pacheco-de-miranda/",
+   "Data de nascimento": "1907",
+   "Nome": "Manuel Pacheco de Miranda"
+  }
+ },
+ {
+  "nome": "Jacinto Baptista",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1926",
+  "morte": "1993",
+  "foto": "fotos/432f3ddb5a6d8146a321ceb74b02cb77.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d8146a321ceb74b02cb77.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Repórter e diretor do Diário Popular, onde editou durante cerca de três décadas o suplemento literário Quinta-feira à Tarde.",
+   "Data de morte": "1993",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1926",
+   "Nome": "Jacinto Baptista"
+  }
+ },
+ {
+  "nome": "Luís Caldeira Lupi",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1901",
+  "morte": "1977",
+  "foto": "fotos/432f3ddb5a6d814fbeb8f90975832244.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d814fbeb8f90975832244.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Correspondente da Reuters e da Associated Press em Portugal. Fundou a agência noticiosa Lusitânia em 1944 e dirigiu-a até ao 25 de Abril.",
+   "Data de morte": "1977",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1901",
+   "Nome": "Luís Caldeira Lupi"
+  }
+ },
+ {
+  "nome": "José Camilo Félix Correia",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1901",
+  "morte": "1969",
+  "foto": "fotos/432f3ddb5a6d81509d90f366a36bc05e.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81509d90f366a36bc05e.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista ligado ao Integralismo Lusitano. Em 1940 assumiu a direção da revista A Esfera.",
+   "Data de morte": "1969",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nFélix Correia à esquerda, numa fotografia do seu espólio. https://garfadasonline.blogspot.com/2013/05/felix-correia-mesa-do-cafe.html",
+   "Data de nascimento": "1901",
+   "Nome": "José Camilo Félix Correia"
+  }
+ },
+ {
+  "nome": "Manuela Saraiva de Azevedo",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1911",
+  "morte": "2017",
+  "foto": "fotos/432f3ddb5a6d815e8911f9dda9e7fe14.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d815e8911f9dda9e7fe14.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Repórter e pioneira do jornalismo profissional feminino em Portugal. Trabalhou no República, no Diário de Lisboa e no Diário de Notícias e chefiou a redação da revista Vida Mundial.",
+   "Data de morte": "2017",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1911",
+   "Nome": "Manuela Saraiva de Azevedo"
+  }
+ },
+ {
+  "nome": "Manuel Pinto de Azevedo Júnior",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1905",
+  "morte": "1978",
+  "foto": "fotos/432f3ddb5a6d815fa4fdceb74617130e.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d815fa4fdceb74617130e.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e empresário, foi diretor de O Primeiro de Janeiro, do Porto, a partir de 1937. Herdou o jornal do pai em 1959 e fez dele uma referência da imprensa portuense.",
+   "Data de morte": "1978",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nFotografia de grupo com Manuel Pinto de Azevedo Júnior identificado na legenda. António Silva, Ultramar, n.º 12, 15 de julho de 1934, p. 3. https://hemerotecadigital.cm-lisboa.pt/Periodicos/Ultramar/N12/N12_master/Ultramar_N12_15Jul1934.pdf#page=3",
+   "Data de nascimento": "1905",
+   "Nome": "Manuel Pinto de Azevedo Júnior"
+  }
+ },
+ {
+  "nome": "Artur Agostinho",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1920",
+  "morte": "2011",
+  "foto": "fotos/432f3ddb5a6d817187e9ed6f4e7e9668.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d817187e9ed6f4e7e9668.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Locutor, repórter e ator, de nome completo Artur Fernandes Agostinho. Trabalhou na Emissora Nacional, dirigiu o Record e apresentou Bola Branca na Rádio Renascença.",
+   "Data de morte": "2011",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1920",
+   "Nome": "Artur Agostinho"
+  }
+ },
+ {
+  "nome": "Adolfo Norberto Lopes",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1900",
+  "morte": "1989",
+  "foto": "fotos/432f3ddb5a6d8176935ec887cb3802a9.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d8176935ec887cb3802a9.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Ajudou a fundar o Diário de Lisboa em 1921, onde foi repórter, chefe de redação e diretor. Foi também diretor do vespertino A Capital.",
+   "Data de morte": "1989",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1900",
+   "Nome": "Adolfo Norberto Lopes"
+  }
+ },
+ {
+  "nome": "Vicente Jorge Silva",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1945",
+  "morte": "2020",
+  "foto": "fotos/432f3ddb5a6d81959cbad7e67886e737.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81959cbad7e67886e737.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista madeirense. Dirigiu o Comércio do Funchal, integrou a direção do Expresso, onde lançou a Expresso Revista, e foi fundador do Público.",
+   "Data de morte": "2020",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 17. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1945",
+   "Nome": "Vicente Jorge Silva"
+  }
+ },
+ {
+  "nome": "Denis Salgado",
+  "areas": [
+   "Jornalismo",
+   "Fotografia"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1895",
+  "morte": "1963",
+  "foto": "fotos/432f3ddb5a6d8195aa82faffdc0afb86.png",
+  "fotos": [
+   "fotos/432f3ddb5a6d8195aa82faffdc0afb86.png"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo, Fotografia",
+   "Biografia": "Fotojornalista e operador de câmara, também referido como Diniz ou Deniz Salgado. Trabalhou no Diário de Lisboa e foi enviado a Espanha para cobrir a Guerra Civil.",
+   "Data de morte": "1963",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nFotografia: Diário de Lisboa, reproduzida a partir do Arquivo da Fundação Mário Soares. https://fotojornalismo13.wordpress.com/2014/01/17/denis-salgado/",
+   "Data de nascimento": "1895",
+   "Nome": "Denis Salgado"
+  }
+ },
+ {
+  "nome": "Eduardo Gageiro",
+  "areas": [
+   "Jornalismo",
+   "Fotografia"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1935",
+  "morte": "2025-06-04",
+  "foto": "fotos/432f3ddb5a6d81a3ac40d9f983e0b96d.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81a3ac40d9f983e0b96d.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo, Fotografia",
+   "Biografia": "Fotojornalista português, autor de reportagens e ensaios fotográficos que documentam a vida quotidiana e o 25 de Abril de 1974.",
+   "Data de morte": "2025-06-04",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nÓbito: https://www.lisboa.pt/cidade-informa/noticias/detalhe/lisboa-lamenta-a-morte-de-eduardo-gageiro-1",
+   "Data de nascimento": "1935",
+   "Nome": "Eduardo Gageiro"
+  }
+ },
+ {
+  "nome": "Augusto Cabrita",
+  "areas": [
+   "Jornalismo",
+   "Fotografia"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1923",
+  "morte": "1993",
+  "foto": "fotos/432f3ddb5a6d81a4a6c1fe4a6b552468.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81a4a6c1fe4a6b552468.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo, Fotografia",
+   "Biografia": "Fotógrafo, fotojornalista e diretor de fotografia. Colaborou com O Século e O Século Ilustrado e realizou reportagens para a RTP em Portugal e no estrangeiro.",
+   "Data de morte": "1993",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1923",
+   "Nome": "Augusto Cabrita"
+  }
+ },
+ {
+  "nome": "João Pereira da Rosa",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1885",
+  "morte": "1962",
+  "foto": "fotos/432f3ddb5a6d81aa8d6de63699553e55.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81aa8d6de63699553e55.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista, empresário e vereador em Lisboa. Teve um papel de relevo na história de O Século, da administração do jornal à sua direção.",
+   "Data de morte": "1962",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1885",
+   "Nome": "João Pereira da Rosa"
+  }
+ },
+ {
+  "nome": "Norberto de Araújo",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1889",
+  "morte": "1952",
+  "foto": "fotos/432f3ddb5a6d81b2a756e8c577238844.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81b2a756e8c577238844.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Norberto Moreira de Araújo começou como tipógrafo e tornou-se jornalista. Trabalhou no Diário de Notícias e no Diário de Lisboa, onde se destacou pela escrita sobre Lisboa.",
+   "Data de morte": "1952",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1889",
+   "Nome": "Norberto de Araújo"
+  }
+ },
+ {
+  "nome": "Fernando Pessa",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1902",
+  "morte": "2002",
+  "foto": "fotos/432f3ddb5a6d81c0b2d2e1b5912bb0c8.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81c0b2d2e1b5912bb0c8.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e locutor. Passou pela Emissora Nacional e pela secção portuguesa da BBC, de onde relatou os bombardeamentos alemães durante a Segunda Guerra Mundial. Trabalhou também na RTP.",
+   "Data de morte": "2002",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1902",
+   "Nome": "Fernando Pessa"
+  }
+ },
+ {
+  "nome": "Joaquim Martins Manso",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1878",
+  "morte": "1956",
+  "foto": "fotos/432f3ddb5a6d81c68e01fee731ba38fa.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81c68e01fee731ba38fa.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e ensaísta. Foi redator principal de A Pátria e fundou em 1921 o Diário de Lisboa, que dirigiu até à morte. Publicou O Jornalismo em 1942.",
+   "Data de morte": "1956",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1878",
+   "Nome": "Joaquim Martins Manso"
+  }
+ },
+ {
+  "nome": "Artur Jardim Portela",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1901",
+  "morte": "1959",
+  "foto": "fotos/432f3ddb5a6d81e7af52e7485140b9e4.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81e7af52e7485140b9e4.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista e escritor da equipa fundadora do Diário de Lisboa. Cobriu a Guerra Civil de Espanha, entrevistou Winston Churchill e Miguel de Unamuno e dirigiu a revista Mundo Gráfico.",
+   "Data de morte": "1959",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf\nRetrato restaurado por IA, imagem fornecida pelo utilizador.\nNotícia do falecimento: Diário de Lisboa, n.º 13023, 12 de março de 1959, p. 1. Casa Comum: https://casacomum.org/visualizador?cota=06534.072.16181",
+   "Data de nascimento": "1901",
+   "Nome": "Artur Jardim Portela"
+  }
+ },
+ {
+  "nome": "Vítor Norberto Lopes Direito",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1931",
+  "morte": "2009",
+  "foto": "fotos/432f3ddb5a6d81ed9ddac789105774a2.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81ed9ddac789105774a2.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista que chefiou as redações de A Capital e do República. A sua atuação no República tornou-o conhecido pelos confrontos com a censura do Estado Novo.",
+   "Data de morte": "2009",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1931",
+   "Nome": "Vítor Norberto Lopes Direito"
+  }
+ },
+ {
+  "nome": "Barradas de Oliveira",
+  "areas": [
+   "Jornalismo"
+  ],
+  "cemiterios": [],
+  "rotas": [],
+  "nascimento": "1912",
+  "morte": "1984",
+  "foto": "fotos/432f3ddb5a6d81f7a61bd37629f0e131.jpg",
+  "fotos": [
+   "fotos/432f3ddb5a6d81f7a61bd37629f0e131.jpg"
+  ],
+  "detalhes": {
+   "Área": "Jornalismo",
+   "Biografia": "Jornalista, ensaísta e escritor. Dirigiu o Diário da Manhã e cofundou a Agência de Notícias e Informações com Dutra Faria e Marques Gastão.",
+   "Data de morte": "1984",
+   "Informação extra": "Jorge Pedro Sousa, Portugal — Pequena história de um grande jornalismo II, ICNOVA, 2022, quadro 10. https://research.unl.pt/ws/portalfiles/portal/46685196/Cole_oICNOVA13_completo.pdf",
+   "Data de nascimento": "1912",
+   "Nome": "Barradas de Oliveira"
+  }
+ },
+ {
   "nome": "Júlia Ramalho",
   "areas": [
    "Artes",
@@ -325,7 +889,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3675.\nBraamcamp Freire, Livro II, Almeidas, linha 3490.\n\nA entrada reúne dois cronistas, Rui de Pina e Garcia de Resende. Braamcamp confronta os seus relatos sobre Duarte de Almeida, o Decepado, na batalha de Toro com os relatos castelhanos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 19201–19209 e 23782 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3675.\nBraamcamp Freire, Livro II, Almeidas, linha 3490.\n\nA entrada reúne dois cronistas, Rui de Pina e Garcia de Resende. Braamcamp confronta os seus relatos sobre Duarte de Almeida, o Decepado, na batalha de Toro com os relatos castelhanos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 19201–19209 e 23782 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt\n\nRevisão Braamcamp — A expressão reúne dois autores citados a propósito do alferes na batalha de Toro. A passagem identifica Rui de Pina separadamente como cronista contemporâneo (Livro II, «Almeidas», linhas 19201–19209 da transcrição). https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Rui de Pina e Resende"
   }
  },
@@ -502,7 +1066,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3481.\nTopónimo. Marca um dos limites do troço de rio no coutamento da quinta de Vila Corça citado por Braamcamp (Livro II, Almeidas, nota da carta de 1391).",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3481.\nTopónimo. Marca um dos limites do troço de rio no coutamento da quinta de Vila Corça citado por Braamcamp (Livro II, Almeidas, nota da carta de 1391).\n\nRevisão Braamcamp — Topónimo usado para delimitar o troço fronteiro à quinta de Vila Corça, no termo de Viseu (Livro II, «Almeidas», linhas 18064 e 18090 da transcrição). https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Porto de Fagil"
   }
  },
@@ -575,6 +1139,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "No capítulo «Sousas», Braamcamp Freire identifica Rui Gomes da Silva como pai de Guiomar e Maria de Meneses. As demais ocorrências da importação ficam por identificar.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Sousas», linhas 13390–13395 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3495.\nBraamcamp Freire, Livro I, Retoques, linha 4280.\nBraamcamp Freire, Livro I, Sousas, linha 2175.",
    "Nome": "Rui Gomes da Silva"
   }
@@ -750,6 +1315,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "No capítulo «Sousas», Pêro de Sousa é identificado como o primeiro filho do segundo casamento de Rui de Sousa. Braamcamp Freire cita ainda uma carta de 24 de abril de 1487 relativa a Rui. As ocorrências dos outros capítulos carecem de identificação própria.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Sousas», linhas 9698–9710 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3491.\nBraamcamp Freire, Livro II, Albuquerques, linha 2253.\nBraamcamp Freire, Livro I, Retoques, linha 4279.\nBraamcamp Freire, Livro I, Vasconcelos, linha 3029.\nBraamcamp Freire, Livro I, Sousas, linha 2173.",
    "Nome": "Rui de Sousa"
   }
@@ -794,7 +1360,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3452.\n\nTopónimo e invocação religiosa. A passagem refere a igreja de São Pedro de Fróis num ato da Chancelaria de D. Fernando, livro I, fólio 108.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 16923–16927 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3452.\n\nTopónimo e invocação religiosa. A passagem refere a igreja de São Pedro de Fróis num ato da Chancelaria de D. Fernando, livro I, fólio 108.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, Almeidas, linhas 16923–16927 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt\n\nRevisão Braamcamp — O índice identifica a expressão de origem como igreja de São Pedro de Fróis (Livro II, p. 287 e linha 35039 da transcrição). O nome da ficha ficou truncado na importação. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Pedro de Fróis"
   }
  },
@@ -897,6 +1463,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "No capítulo «Pereiras», Braamcamp Freire refere Pêro Anes como preso em Vila Nova da Cerveira, sob acusação de matar Fernão Pita. Fernão Pereira, então almoxarife de Ponte de Lima, libertou-o e facilitou-lhe a fuga. A ocorrência dos Almeidas carece de identificação própria.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Pereiras», p. 318, linhas 14957–14964 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3470.\nBraamcamp Freire, Livro I, Pereiras, linha 2453.",
    "Nome": "Pêro Anes"
   }
@@ -1089,7 +1656,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3574.\nTopónimo. Nome de uma quinta no termo de Viseu, mencionada no coutamento de um troço do rio (Livro II, Almeidas).",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3574.\nTopónimo. Nome de uma quinta no termo de Viseu, mencionada no coutamento de um troço do rio (Livro II, Almeidas).\n\nRevisão Braamcamp — Nome de uma quinta no termo de Viseu, referida na demarcação que menciona o porto de Fagil (Livro II, «Almeidas», linhas 18064 e 18090 da transcrição). https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Vila Corça"
   }
  },
@@ -1310,7 +1877,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3584.\nBem imóvel. A passagem refere a vinha do Sinal, no julgado de Gaia, associada a Pedro Gil do Sem. A grafia Sinal consta da passagem relativa à doação a Pedro Gil do Sem, linha 21709 da transcrição digital (Livro II, Almeidas, pp. 374 e 379).",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3584.\nBem imóvel. A passagem refere a vinha do Sinal, no julgado de Gaia, associada a Pedro Gil do Sem. A grafia Sinal consta da passagem relativa à doação a Pedro Gil do Sem, linha 21709 da transcrição digital (Livro II, Almeidas, pp. 374 e 379).\n\nRevisão Braamcamp — Nome de uma vinha em Gaia, referida nos Almeidas (Livro II, linha 21709 da transcrição). https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Nome": "Vinha do Sinal"
   }
  },
@@ -2101,6 +2668,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Recebeu por doação a renda da mouraria de Évora, segundo carta da Chancelaria de D. Fernando citada por Braamcamp Freire.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, nota 3, linhas 16993–16994 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3501.",
    "Nome": "Rui Martins Toscano"
   }
@@ -2260,6 +2828,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Manuel de Sousa Coutinho adotou o nome de Frei Luís de Sousa ao ingressar na Ordem dos Pregadores. Foi casado com Madalena de Vilhena. Como cronista dominicano, trabalhou na História de São Domingos e escreveu a Vida de Frei Bartolomeu dos Mártires.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, apêndice dos «Almeidas», pp. 414–427; Olisipo, n.º 133.",
    "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3643.\nBraamcamp Freire, Livro II, Andradas, linha 2502.\nApêndice do capítulo dos Almeidas, Livro II, pp. 414–427.",
    "Nome": "Frei Luís de Sousa"
   }
@@ -2421,6 +2990,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Tareja Gil, também conhecida como Teresa Gil, fundou em 1307 o convento dominicano de Sancti Spiritus, em Toro, na atual província espanhola de Zamora. A sua iniciativa está documentada no estudo histórico do convento.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Almeidas» e Apêndice; Boletín Oficial del Estado, n.º 266, 4 de novembro de 2008.",
    "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3630.\nBraamcamp Freire, Livro II, Almeidas, linha 3049.",
    "Nome": "D. Tareja Gil"
   }
@@ -2835,6 +3405,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "No capítulo «Sousas», Braamcamp Freire refere um trovador chamado Nuno Pereira e relata a sua rivalidade com Jorge da Silveira. A correspondência com a ocorrência dos Almeidas fica por confirmar.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Sousas», linhas 13953–13954 e 13994 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3433.\nBraamcamp Freire, Livro I, Sousas, linha 2115.",
    "Nome": "Nuno Pereira"
   }
@@ -2849,7 +3420,8 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3403.",
+   "Biografia": "Braamcamp Freire identifica Martim Vaz de Castelo Branco como pai de Leonor, mulher de Martim Lourenço de Almeida. Na inscrição de Simão Vaz de Castelo Branco, o pai de Leonor figura como Martim Vasques de Castelo Branco, monteiro-mor do reino.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», pp. 307–308, linhas 17997–17999 e 18033–18035 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linhas 3403, 3398 e 3399 da importação.\n\nRevisão Braamcamp — a narrativa e a inscrição identificam o mesmo pai de Leonor, mulher de Martim Lourenço de Almeida. Fichas redundantes: Martim Vasques de Castello Branco (42bf3ddb-5a6d-818f-a9e4-f3f9c463e37f) e Martim Vasques de Castelo Branco (42bf3ddb-5a6d-81e7-8163-c7a5ae3957b9). Livro II, «Almeidas», pp. 307–308, linhas 17997–17999 e 18033–18035 da transcrição.",
    "Nome": "Martim Vaz de Castelo Branco"
   }
  },
@@ -3007,6 +3579,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Senhor de Alvarenga. Casou com Inês Pais, filha de Paio Rodrigues de Valadares, conhecido por Paio Sovela. Foi sogro de Martim Mendes de Vasconcelos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 23102–23106 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3394.",
    "Nome": "Martim Pires de Alvarenga"
   }
@@ -3121,6 +3694,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "O capítulo «Cunhas» distingue homónimos. Um Martim Vasques da Cunha foi alcaide-mor de Celorico de Basto. Outro, filho primogénito de Beatriz Lopes, é identificado por Braamcamp Freire pela sua participação na batalha de Trancoso. A atribuição das restantes ocorrências da importação fica por confirmar.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Cunhas», linhas 6761–6797 e 7176–7181 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3397.\nBraamcamp Freire, Livro I, Sousas, linha 2086.\nBraamcamp Freire, Livro I, Cunhas, linha 1203.",
    "Nome": "Martim Vasques da Cunha"
   }
@@ -3234,6 +3808,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi senhor da casa e honra de Alvarenga, segundo o Nobiliário do Conde D. Pedro citado por Braamcamp Freire. Era genro de Martim Pires de Alvarenga e irmão de Gonçalo Mendes de Vasconcelos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 23102–23108 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3393.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2959.",
    "Nome": "Martim Mendes de Vasconcelos"
   }
@@ -3434,6 +4009,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filho de António de Almeida e de Isabel Dias de Figueiredo. Casou com Lucrécia Ribeiro de Cosgaia. A filha única do casal, Maria de Almeida, casou com Luís Freire de Andrade.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18582–18589 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3367.",
    "Nome": "Marcos de Almeida Castelo Branco"
   }
@@ -3590,6 +4166,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "No capítulo «Melos», Braamcamp Freire inclui Martim de Almeida entre os portugueses que participaram no torneio de Sueiro de Quiñones. Identifica-o como sobrinho de Pêro Vasques de Castelo Branco, também participante. A ligação desta ocorrência à ficha dos Almeidas fica por confirmar.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Melos», nota 3 antes da p. 451, linhas 21602–21603 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3387.\nBraamcamp Freire, Livro I, Melos, linha 3800.",
    "Nome": "Martim de Almeida"
   }
@@ -3646,6 +4223,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Casou com Marcos de Almeida Castelo Branco. Foi mãe de Maria de Almeida, filha única do casal, e avó materna de João Freire de Almeida Castelo Branco, quinto senhor do morgado da Paia.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18582–18589 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3341.",
    "Nome": "Lucrécia Ribeiro de Cosgaia"
   }
@@ -3745,6 +4323,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Cavaleiro fidalgo e cavaleiro da Ordem de Cristo. Casou com Maria de Almeida, filha de Marcos de Almeida Castelo Branco e de Lucrécia Ribeiro de Cosgaia. O primogénito do casal, João Freire de Almeida Castelo Branco, tornou-se o quinto senhor do morgado da Paia.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18582–18589 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3348.\nBraamcamp Freire, Livro I, Sousas, linha 2035.",
    "Nome": "Luís Freire de Andrade"
   }
@@ -3975,6 +4554,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "José Anastácio de Figueiredo foi cónego da Colegiada de Nossa Senhora da Oliveira de Guimarães e membro correspondente da Academia Real das Ciências. Em 1800 publicou, em três volumes, a Nova História da Militar Ordem de Malta, dedicada à ordem e aos seus grão-priores em Portugal.\n\nFontes: Nova História da Militar Ordem de Malta, Lisboa, 1800; Museu Arqueológico do Carmo, catálogo de publicações.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3295.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 1269.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2912.\nBraamcamp Freire, Livro I, Pereiras, linha 2427.\nBraamcamp Freire, Livro I, Sousas, linha 2013.",
    "Nome": "José Anastácio de Figueiredo"
   }
@@ -4659,6 +5239,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João das Regras foi jurista e interveio nas Cortes de Coimbra de 1385, defendendo a eleição do mestre de Avis, futuro D. João I. Foi senhor de Cascais de 1386 até à sua morte em 1404.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Almeidas»; BITAGAP, texid 10624.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3263.",
    "Nome": "João das Regras"
   }
@@ -4673,6 +5254,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Carlos Feo Cardoso de Castelo Branco e Torres foi coautor, com Manuel de Castro Pereira de Mesquita, da Resenha das famílias titulares do Reino de Portugal. A obra, editada pela Imprensa Nacional em 1838, reúne apontamentos genealógicos e biográficos sobre a nobreza titulada.\n\nFonte: Resenha das famílias titulares do Reino de Portugal, Imprensa Nacional, 1838.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3258.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Albuquerques, linha 2131.\nBraamcamp Freire, Livro II, Silvas, linha 1202.\nBraamcamp Freire, Livro I, Sousas, linha 1966.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 1201. Forma transcrita: «João Carlos Feo».\nBraamcamp Freire, Livro II, Albuquerques, linha 2130. Forma transcrita: «João Carlos Feo».\nBraamcamp Freire, Livro I, Retoques, linha 4220. Forma transcrita: «João Carlos Feo».\nBraamcamp Freire, Livro I, Sousas, linha 1964. Forma transcrita: «João Carlos Feo».",
    "Nome": "João Carlos Feo Cardoso de Castelo Branco e Torres"
   }
@@ -4701,6 +5283,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Na ocorrência do capítulo «Melos», João Freire é identificado como João Freire de Andrade. Participou no torneio de Sueiro de Quiñones e quebrou três lanças numa justa a 17 de julho. Braamcamp Freire admite que possa ter sido o futuro senhor de Alcoutim. As ocorrências abreviadas dos capítulos «Almeidas» e «Andradas» carecem de identificação própria.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Melos», nota 3 imediatamente antes da p. 451, linhas 21602–21610 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3279.\nBraamcamp Freire, Livro II, Andradas, linha 2548.\nBraamcamp Freire, Livro I, Melos, linha 3704.",
    "Nome": "João Freire"
   }
@@ -4844,6 +5427,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Fernandes da Silveira foi doutor e serviu a Coroa no reinado de D. Afonso V. A carta régia de 27 de abril de 1475 concedeu-lhe o título de barão de Alvito, extensivo aos seus descendentes, pelos serviços prestados.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Almeidas»; BITAGAP, cnum 49942.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3273.",
    "Nome": "João Fernandes da Silveira"
   }
@@ -5061,6 +5645,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Casou com António de Almeida, identificado como o segundo desse nome na sequência genealógica apresentada por Braamcamp Freire. Foi mãe de Marcos de Almeida Castelo Branco.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18582–18585 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3244.",
    "Nome": "Isabel Dias de Figueiredo"
   }
@@ -6965,8 +7550,8 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
-   "Biografia": "Fidalgo da casa do príncipe D. João. Combateu em Toro e, segundo a documentação citada por Braamcamp Freire, teve papel decisivo na recuperação da bandeira real. Fonte: Braamcamp Freire, Brasões da Sala de Sintra, Livro II, capítulo «Almeidas».",
-   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linha 3635.\nBraamcamp Freire, Livro II, Almeidas, linha 3077.",
+   "Biografia": "Fidalgo da casa do príncipe D. João. Combateu em Toro e, segundo a documentação citada por Braamcamp Freire, teve papel decisivo na recuperação da bandeira real. O autor refere-o também como Diogo de Lemos ao discutir o papel de Gonçalo Pires na recuperação da bandeira.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 19043–19052 e 19095–19112, e Apêndice, linhas 23704–23717 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
+   "Informação extra": "Braamcamp Freire, Livro II, Apêndice, linhas 3635 e 3633.\nBraamcamp Freire, Livro II, Almeidas, linhas 3077 e 3068.\nVariante abreviada na ficha redundante «Diogo de Lemos» (42bf3ddb-5a6d-819c-aa51-cb59ab8413cf).",
    "Nome": "Diogo Gomes de Lemos"
   }
  },
@@ -7376,6 +7961,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pai de Ana Clemência de Almeida Castelo Branco, nona e última administradora do morgado da Paia, e tio de António José de Almeida Castelo Branco, que a precedeu na administração. Fonte — Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18593–18597. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3073.",
    "Nome": "Diogo Fernandes de Almeida Castelo Branco"
   }
@@ -7802,6 +8388,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha única de Marcos de Almeida Castelo Branco e de Lucrécia Ribeiro de Cosgaia. Casou com Luís Freire de Andrade, cavaleiro da Ordem de Cristo. O primogénito do casal, João Freire de Almeida Castelo Branco, foi o quinto senhor do morgado da Paia.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18584–18589 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2995.",
    "Nome": "D. Maria de Almeida"
   }
@@ -8739,6 +9326,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Paio Rodrigues de Valadares, conhecido por Paio Sovela. Casou com Martim Pires de Alvarenga, referido por Braamcamp Freire na sucessão da casa e honra de Alvarenga.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 23102–23105 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2917.",
    "Nome": "D. Inês Pais"
   }
@@ -9565,6 +10153,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Álvaro Pais exerceu o ofício de chanceler-mor de D. Pedro I e de D. Fernando. Em Lisboa, apoiou o mestre de Avis durante a crise de 1383. Braamcamp Freire examina a sua atividade na chancelaria e o testamento de Sentil Esteves, sua mulher.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 477–479.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2717.\nBraamcamp Freire, Livro II, Andradas, linha 2299.\nBraamcamp Freire, Livro I, Melos, linha 3110.",
    "Nome": "Álvaro Pais"
   }
@@ -9637,6 +10226,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Casou com Diogo Fernandes de Almeida. Deste casamento nasceu Lopo de Almeida, apresentado por Braamcamp Freire como o filho mais velho de Diogo Fernandes.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 20207–20209 e 20256 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2749.",
    "Nome": "Beatris Anes"
   }
@@ -10051,6 +10641,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Marido de Feliciana Josefa de Almeida Castelo Branco, irmã de Ana Clemência, a última administradora do morgado da Paia. Faleceu em 4 de novembro de 1810. A viúva morreu em 14 de fevereiro de 1812.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 320, linhas 18625–18630 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2729.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 84.",
    "Nome": "António de Melo da Silva e Vasconcelos"
   }
@@ -10692,7 +11283,7 @@
   "fotos": [],
   "detalhes": {
    "Biografia": "Filha de Diogo Fernandes de Almeida Castelo Branco. Foi a nona e última administradora do morgado da Paia. Uma sentença de 24 de janeiro de 1801 retirou-lhe o vínculo e foi confirmada pela Relação em 1812. Morreu solteira na Paia, em 20 de setembro de 1806.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 18593–18602 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
-   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2825.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 242.",
+   "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2825.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Silvas, linha 242.\nBraamcamp Freire, Livro II, Almeidas, linha 2824. Variante abreviada «D. Ana Clemência», ficha 42bf3ddb-5a6d-8135-b565-db2ad5e54c44. O nome completo e a forma abreviada surgem na mesma passagem (p. 319, linhas 18595–18602).",
    "Nome": "D. Ana Clemência de Almeida Castelo Branco"
   }
  },
@@ -15575,6 +16166,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gonçalo Vasques Coutinho comprou a Estêvão Dias do Avelar a terra de Povolide, perto de Viseu. D. João I confirmou-lhe a aquisição. Foi pai de Brites Coutinho, que casou com Pedro de Meneses, conde de Viana e de Vila Real.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Meneses» e p. 475.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 2101.\nBraamcamp Freire, Livro I, Melos, linha 3646.\nBraamcamp Freire, Livro I, Meneses, linha 593.",
    "Nome": "Gonçalo Vasques Coutinho"
   }
@@ -15631,6 +16223,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gonçalo Vaz de Melo, primogénito de Luís Álvares, foi mestre-sala e sucedeu à tia na administração da capela de António Durães. D. Afonso V aforou-lhe em 1478 a Quinta da Terrugem, no reguengo de Oeiras de Ribamar.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 481.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 2103.\nBraamcamp Freire, Livro I, Retoques, linha 4214.\nBraamcamp Freire, Livro I, Melos, linha 3652.\nBraamcamp Freire, Livro I, Sousas, linha 1946.\nBraamcamp Freire, Livro I, Cunhas, linha 1103.",
    "Nome": "Gonçalo Vaz de Melo"
   }
@@ -20422,6 +21015,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Álvaro da Cunha, filho de Luís Álvares e de Teresa de Albuquerque, foi estribeiro-mor de D. João II. Já exercia o cargo em 1487, quando recebeu a terra de Penajoia, e acompanhou o rei nas justas de Évora de 1490.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 480.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 1697.\nBraamcamp Freire, Livro II, Silvas, linha 51.\nBraamcamp Freire, Livro I, Melos, linha 3098.\nBraamcamp Freire, Livro I, Sousas, linha 1341.\nBraamcamp Freire, Livro I, Cunhas, linha 741.\nBraamcamp Freire, Livro I, Meneses, linha 382.",
    "Nome": "Álvaro da Cunha"
   }
@@ -22540,6 +23134,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís de Figueiredo Falcão compilou em 1607 um levantamento das rendas e do património da Coroa portuguesa, incluindo o reino, a Índia e as ilhas adjacentes. O manuscrito conserva-se no Arquivo Nacional da Torre do Tombo.\n\nFontes: ANTT, PT/TT/MMIP/49; BRASILHIS, Universidade de Salamanca.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1329.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro I, Melos, linha 3754.\nBraamcamp Freire, Livro I, Pereiras, linha 2434.",
    "Nome": "Luís de Figueiredo Falcão"
   }
@@ -24362,6 +24957,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Administrador do morgado da Paia, neto de João Freire de Almeida Castelo Branco. Nasceu em 28 de agosto de 1688 e morreu em 17 de setembro de 1763. Comprou a quinta da Azenha Velha, em Odivelas, em 17 de setembro de 1721, reintegrando-a no património da família. Fonte — Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18580–18593. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1409.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Almeidas, linha 3402.",
    "Nome": "Martim Vaz de Almeida Castelo Branco"
   }
@@ -26134,6 +26730,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Primogénito de Luís Freire de Andrade e de Maria de Almeida. Tornou-se o quinto senhor do morgado da Paia por sentença. Sucedeu-lhe na administração a filha Feliciana Josefa de Almeida Castelo Branco, casada com Sebastião de Freitas de Macedo.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 319, linhas 18585–18591 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1226.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Almeidas, linha 3280.",
    "Nome": "João Freire de Almeida Castelo Branco"
   }
@@ -39078,6 +39675,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "António José de Melo e Torres, filho de Garcia de Melo e Torres, foi o terceiro conde da Ponte. Recebeu o título por carta de 16 de janeiro de 1703. Morreu sem descendência, e a casa passou ao ramo de Luís de Saldanha da Gama de Melo e Torres.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 493–494.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 93.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro I, Melos, linha 3141.",
    "Nome": "António José de Melo e Torres"
   }
@@ -39290,6 +39888,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Lourenço de Ferreira foi alcaide de Castelo Bom em 1394, de Trancoso em 1396 e da Guarda em 1397. Era alcaide de Bragança em 1404, quando D. João I o dispensou da pensão anual que devia pela aldeia de Paradela, no termo de Mogadouro.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 475.",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4226.\nBraamcamp Freire, Livro I, Melos, linha 3712.",
    "Nome": "João Lourenço de Ferreira"
   }
@@ -39711,6 +40310,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Estêvão Dias do Avelar foi proprietário da terra de Povolide, perto de Viseu. Vendeu-a a Gonçalo Vasques Coutinho, cuja aquisição foi confirmada por D. João I. Braamcamp Freire usa essa carta para demonstrar que o lugar já existia no final do século XIV.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 475, nota 5.",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4190.\nBraamcamp Freire, Livro I, Melos, linha 3560.",
    "Nome": "Estêvão Dias do Avelar"
   }
@@ -40159,6 +40759,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Segunda filha de Joane Mendes de Vasconcelos. Casou por volta de 1423 com Pedro de Castro, primeiro senhor de Bemviver.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Vasconcelos», linhas 16583–16595 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4175.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2763.",
    "Nome": "D. Teresa de Vasconcelos"
   }
@@ -40439,6 +41040,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João de Melo Manuel da Câmara foi o primeiro conde da Silva. D. Maria II concedeu-lhe o título em vida por decreto de 17 de novembro de 1852. Era bisneto de Francisco Manuel de Melo e pai do segundo conde.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 474.",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4100.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro I, Melos, linha 3370.",
    "Nome": "D. João de Melo Manuel da Câmara"
   }
@@ -41014,6 +41616,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Simão da Cunha de Ataíde casou com Inês de Melo, herdeira das terras da casa de Povolide. O filho do casal, Tristão da Cunha de Melo, foi confirmado como oitavo senhor de Povolide em 1613, depois da morte da mãe.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 477.",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4287.\nA nota de «Retoques» remete para a p. 176 do Livro I, capítulo de Cunha.",
    "Nome": "Simão da Cunha de Ataíde"
   }
@@ -41617,6 +42220,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Tristão da Cunha de Melo foi filho de Inês de Melo e de Simão da Cunha de Ataíde. Sucedeu à mãe como 8.º senhor de Povolide, por confirmação de 7 de junho de 1613. Foi avô do primeiro conde de Povolide.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 477.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3952.",
    "Nome": "Tristão da Cunha de Melo"
   }
@@ -41771,6 +42375,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Teresa Gonçalves de Figueiredo foi mulher de João Lourenço de São Paio, alcaide da Covilhã, segundo o Nobiliário de Diogo Gomes de Figueiredo, citado por Braamcamp Freire. A mesma fonte assinala que também era conhecida como Senhorinha Gomes de Figueiredo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 472.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3943.",
    "Nome": "Teresa Gonçalves de Figueiredo"
   }
@@ -41883,6 +42488,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Suzana Antunes foi mulher de Gaspar Gonçalves e mãe de André Gonçalves, nomeado almoxarife de Sintra por D. Manuel em 1501. O parentesco é referido por Braamcamp Freire ao tratar do testamento do vigário Duarte Fernandes.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 501.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3942.",
    "Nome": "Suzana Antunes"
   }
@@ -41967,6 +42573,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Tristão da Cunha de Ataíde foi o 10.º senhor de Povolide e o primeiro conde de Povolide, por carta de 8 de janeiro de 1709. Era neto de Tristão da Cunha de Melo, 8.º senhor de Povolide.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 477.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3950.\nBraamcamp Freire, Livro I, Cunhas, linha 1298.",
    "Nome": "Tristão da Cunha de Ataíde"
   }
@@ -42051,6 +42658,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Sentil Esteves foi mulher de Álvaro Pais, identificado no seu testamento como vedor-mor da Chancelaria de D. Fernando. O casal vivia em Lisboa. Braamcamp Freire reexaminou a data do testamento e apontou uma discrepância na cópia publicada.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 478.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3924.",
    "Nome": "Sentil Esteves"
   }
@@ -42865,6 +43473,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pêro Lourenço de Ferreira foi cavaleiro da casa de D. Duarte e senhor de Povolide e Castro Verde. Casou com Beatriz de Melo, filha de Martim Afonso de Melo. Em 1434, D. Duarte dispensou-o da pensão que incidia sobre a aldeia de Paradela.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 475–476.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3863.",
    "Nome": "Pêro Lourenço de Ferreira"
   }
@@ -43117,6 +43726,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pêro Vaz da Cunha, conhecido como o Bisagudo, comandou a armada que levou Bemoím ao Senegal em 1489. Em 1500, mestre João, da armada de Pedro Álvares Cabral, referiu numa carta a D. Manuel um mapa-múndi que estava na posse de Pêro Vaz.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 480–481.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3869.",
    "Nome": "Pêro Vaz da Cunha"
   }
@@ -43272,6 +43882,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro de Saldanha Albuquerque Castro Ribafria foi fidalgo da Casa Real, comendador da Ordem de Cristo e administrador do morgado de Ribafria. Em setembro de 1727 obteve provisão régia para sub-rogar as suas casas nobres de Sintra e os terrenos anexos.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 504.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3846.",
    "Nome": "Pedro de Saldanha Albuquerque Castro Ribafria"
   }
@@ -43594,6 +44205,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Manuel de Saldanha da Gama foi irmão de Luís de Saldanha da Gama de Melo e Torres, 4.º conde da Ponte. Era pai de João de Saldanha da Gama de Melo e Torres, que sucedeu à prima Leonor na casa e recebeu o título de 6.º conde da Ponte em 1802.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 495.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3780.",
    "Nome": "Manuel de Saldanha da Gama"
   }
@@ -43706,6 +44318,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria Luís de Sá casou com Gaspar Gonçalves de Ribafria. Em 1544, a confraria dos Fiéis de Deus, de São Martinho de Sintra, formalizou a favor do casal um novo emprazamento de uma propriedade em Mata Mouros.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 502.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3789.",
    "Nome": "Maria Luís de Sá"
   }
@@ -43720,6 +44333,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Nuno de Melo sucedeu ao irmão João de Melo no senhorio de Povolide. A carta régia de 24 de julho de 1464 confirmou-lhe Povolide, Castro Verde e a aldeia de Paradela. Foi pai de João de Melo, que lhe sucedeu.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 476.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3824.",
    "Nome": "Nuno de Melo"
   }
@@ -44087,6 +44701,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Henrique de Figueiredo, primogénito de João Lourenço de São Paio, foi escrivão da Fazenda de D. Afonso V e de D. João II. O ofício continuou a ser exercido por descendentes seus ao serviço de outros monarcas.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 472.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3658.",
    "Nome": "Henrique de Figueiredo"
   }
@@ -44129,6 +44744,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gaspar Gonçalves de Ribafria foi cavaleiro da Ordem de Cristo. Recebeu carta de armas em 1541, feita por António de Holanda. A carta reconheceu a torre e a quinta de Ribafria, junto de Sintra, como solar e deu-lhe o apelido pelo qual ficou conhecido.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 497.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3627.",
    "Nome": "Gaspar Gonçalves de Ribafria"
   }
@@ -44367,6 +44983,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gaspar de Valadares serviu como moço da câmara régia e casou com Felipa Ribeira. Braamcamp Freire menciona o casamento ao reconstituir a família do almoxarife André Gonçalves.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 502.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3622.",
    "Nome": "Gaspar de Valadares"
   }
@@ -44395,6 +45012,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Rodrigues Coutinho, irmão de Margarida de Vilhena, recebeu de D. Duarte uma herdade que a Coroa comprara à irmã. A transação ficou documentada numa carta de padrão de julho de 1449.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 425, nota 7.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3716.",
    "Nome": "João Rodrigues Coutinho"
   }
@@ -44423,6 +45041,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "José António de Saldanha Meneses e Sousa casou em 1758 com Leonor de Saldanha da Gama e recebeu nesse ano o título de 5.º conde da Ponte. Foi mordomo-mor de D. Pedro III e brigadeiro do regimento de Peniche. Morreu em 1785 sem descendência.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 495.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3727.",
    "Nome": "José António de Saldanha Meneses e Sousa"
   }
@@ -44563,6 +45182,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João de Saldanha da Gama esteve entre os apoiantes da aclamação de D. João IV. Serviu o rei na Guerra da Restauração e morreu na batalha de Montijo, a 26 de maio de 1644. Foi pai de Luís de Saldanha da Gama, primeiro senhor de Assequins.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 494.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3694.",
    "Nome": "João de Saldanha da Gama"
   }
@@ -44829,6 +45449,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Lourenço de São Paio esteve ao serviço de Fernando de Castro e foi alcaide da Covilhã. Casou com Teresa Gonçalves de Figueiredo, também chamada Senhorinha em fontes genealógicas. Entre os filhos do casal contam-se Henrique, Gomes e Pedro de Figueiredo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 471–472.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3713.",
    "Nome": "João Lourenço de San Paio"
   }
@@ -44843,6 +45464,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Rodrigues de Torres, filho de Afonso de Torres e de Violante de Melo, sucedeu no morgado e mandou edificar a capela de Nossa Senhora do Bom Sucesso, na atual calçada do Lavra, em Lisboa. Casou com Guiomar de Vilhena e foi pai do genealogista Afonso de Torres.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 490.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3718.",
    "Nome": "João Rodrigues de Torres"
   }
@@ -44955,6 +45577,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor Dias, filha de Diogo Álvares, casou com Estêvão Eanes da Grã. Depois de enviuvar, administrou a capela de António Durães na Sé de Lisboa. Em 1468 nomeou para lhe suceder o sobrinho Gonçalo Vaz de Melo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 479.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3739.",
    "Nome": "Leonor Dias"
   }
@@ -45109,6 +45732,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís de Saldanha da Gama tornou-se primeiro senhor de Assequins por carta de 1671. Casou com Madalena de Mendonça, filha do primeiro conde da Ponte. Governou Mazagão e Campo Maior, integrou o Conselho de Guerra e morreu a 24 de setembro de 1721.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 494.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3758.",
    "Nome": "Luís de Saldanha da Gama"
   }
@@ -45123,6 +45747,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Lourenço Martins da Praça foi o amo que criou D. João, futuro mestre de Avis. António Durães, a quem serviu, nomeou-o no testamento como primeiro administrador da capela que instituiu na Sé de Lisboa.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 479.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3749.",
    "Nome": "Lourenço Martins da Praça"
   }
@@ -45137,6 +45762,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís Álvares, filho de Diogo Álvares, foi cavaleiro e mestre-sala de D. João I. Casou com Teresa de Albuquerque em 1439. Entre os filhos do casal contavam-se Gonçalo Vaz de Melo, Álvaro da Cunha e Pêro Vaz da Cunha.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 479–480.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3750.\nBraamcamp Freire, Livro I, Sousas, linha 2028.\nBraamcamp Freire, Livro I, Cunhas, linha 1170.",
    "Nome": "Luís Alvares"
   }
@@ -45347,6 +45973,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís de Saldanha da Gama de Melo e Torres foi o 3.º senhor de Assequins e recebeu o título de 4.º conde da Ponte por carta de 9 de abril de 1756. Morreu a 8 de fevereiro de 1757. A filha única, Leonor, sucedeu-lhe na casa.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 494.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3760.",
    "Nome": "Luís de Saldanha da Gama Melo e Torres"
   }
@@ -45798,6 +46425,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Felipa Ribeira casou com Gaspar de Valadares, moço da câmara régia. Os nobiliários citados por Braamcamp Freire apresentam-na como filha de André Gonçalves, almoxarife de Sintra, e de Ana Ribeira.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 502–503.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3568.",
    "Nome": "Felipa Ribeira"
   }
@@ -45896,6 +46524,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Garcia de Melo e Torres foi filho de Francisco de Melo, marquês de Sande, e de Leonor Manrique de Torres. Sucedeu na casa materna e foi o 2.º conde da Ponte. O filho António José de Melo e Torres recebeu a confirmação do título em 1703.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 493–494.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3615.",
    "Nome": "Garcia de Melo de Torres"
   }
@@ -46023,6 +46652,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Diogo de Torres foi mercador em Lisboa, onde já se encontrava no reinado de D. Manuel. Recebeu em 1520 privilégios semelhantes aos dos mercadores alemães. Em 1525, D. João III naturalizou-o, juntamente com o irmão Afonso, e reconheceu-os como cidadãos de Lisboa.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 483.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3521.",
    "Nome": "Diogo de Torres"
   }
@@ -46289,6 +46919,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Diogo de Saldanha veio de Castela para Portugal ao serviço de Joana de Castela, a Excelente Senhora, de quem era secretário. Combateu em Toro ao lado de D. Afonso V, acompanhou-o a França e foi enviado a Roma em 1476. Casou com Maria Rodrigues de Bobadilha.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 496.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3520.",
    "Nome": "Diogo de Saldanha"
   }
@@ -46345,6 +46976,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Duarte de Melo da Silva, 6.º senhor de Povolide, sucedeu ao pai, Cristóvão de Melo. A confirmação dos seus direitos foi renovada em 1574. Morreu em Alcácer Quibir e deixou filhas do seu segundo casamento, com Margarida de Mendonça.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 476.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3549.",
    "Nome": "Duarte de Melo da Silva"
   }
@@ -46976,6 +47608,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco Manuel de Melo foi chamado da Índia pelo tio, Francisco de Melo, para lhe suceder na casa, por este não ter filhos. Foi bisavô de João de Melo Manuel da Câmara, primeiro conde da Silva.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 474.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3302.",
    "Nome": "D. Francisco Manuel de Melo"
   }
@@ -47074,6 +47707,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Inês de Torres, filha de Diogo de Torres e de Beatriz de Castilho, casou com Francisco de Medina Salazar, jurado de Sevilha. O alvará régio de 23 de setembro de 1550, citado por Braamcamp Freire, regista o dote de cinco mil e quinhentos cruzados prometido pelos pais.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 489.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3329.",
    "Nome": "D. Inês de Torres"
   }
@@ -47172,6 +47806,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Guiomar de Vilhena, filha de Rui Teles de Meneses, alcaide-mor da Covilhã, casou com João Rodrigues de Torres. Foi mãe de Afonso de Torres, genealogista que sucedeu ao pai no morgado.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 490.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3317.\nBraamcamp Freire, Livro I, Melos, linha 3316. Variante importada: «D Guiomar de Vilhena».",
    "Nome": "D. Guiomar de Vilhena"
   }
@@ -47200,6 +47835,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Guterre Coutinho foi poeta do Cancioneiro Geral e primeiro marido de Isabel Pereira, filha de Gonçalo de Castelo Branco. Depois de enviuvar, Isabel casou com o mestre-sala Jorge de Melo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 481.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3319.",
    "Nome": "D. Guterre Coutinho"
   }
@@ -47621,6 +48257,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro de Ataíde foi filho de Álvaro de Ataíde e da sua primeira mulher, Leonor de Noronha. Foi condenado no reinado de D. João II e executado em Setúbal. Deixou um filho, Fernando de Ataíde, que D. Manuel reabilitou por carta de 27 de agosto de 1496.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 418–419.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3475.",
    "Nome": "D. Pedro de Ataíde"
   }
@@ -47663,6 +48300,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Violante de Melo, filha de João de Melo, alcaide-mor de Castelo de Vide, casou com Afonso de Torres, o Moço. Os dois ainda viviam em outubro de 1578. Entre os filhos do casal contavam-se João Rodrigues de Torres e Garcia de Melo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 489–490.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3513.",
    "Nome": "D. Violante de Melo"
   }
@@ -47957,6 +48595,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor de Saldanha da Gama foi filha única do 4.º conde da Ponte. Recebeu o título da casa em 1757 e casou no ano seguinte com José António de Saldanha Meneses e Sousa. Em fevereiro de 1782 já era falecida, segundo o registo da transmissão da renda do morgado dos Torres.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 494–495.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3401.\nBraamcamp Freire, Livro I, Melos, linha 3402. Variante importada: «D Leonor de Saldanha da Gama».",
    "Nome": "D. Leonor de Saldanha da Gama"
   }
@@ -48013,6 +48652,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria Rodrigues de Bobadilha casou em Castela com Diogo de Saldanha, secretário de Joana de Castela. Braamcamp Freire identifica o casal como antepassado de vários ramos portugueses dos Saldanhas, entre eles as casas da Ponte, da Ega e de Rio Maior.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», p. 496.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3454.",
    "Nome": "D. Maria Rodrigues de Bobadilha"
   }
@@ -48224,6 +48864,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria de Portugal, condessa de Penalva, foi dama de Catarina de Bragança. Em 1662 acompanhou a rainha a Inglaterra na companhia do irmão, Francisco de Melo.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 473.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3438.\nBraamcamp Freire, Livro I, Cunhas, linha 944.",
    "Nome": "D. Maria de Portugal"
   }
@@ -48238,6 +48879,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor Manrique de Torres sucedeu no morgado ao pai, o genealogista Afonso de Torres. Em 1647 recebeu o padrão de cem mil réis de juro que pertencia ao vínculo. Casou com Francisco de Melo, futuro marquês de Sande.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 490.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3404.",
    "Nome": "D. Leonor Manrique de Torres"
   }
@@ -48448,6 +49090,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Elvira Maria de Vilhena foi dama da rainha Catarina de Bragança. Recebeu o título de condessa de Pontével por carta de 2 de abril de 1662, referida por Braamcamp Freire a partir da chancelaria de D. Afonso VI.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 473.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3267.\nBraamcamp Freire, Livro I, Sousas, linha 1479.\nBraamcamp Freire, Livro I, Cunhas, linha 835.",
    "Nome": "D. Elvira Maria de Vilhena"
   }
@@ -48646,6 +49289,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Elvira de Torres de Alarcão, filha de Gaspar de Torres, sucedeu nos morgados instituídos pelo pai e pelo avô Afonso de Torres. Do segundo casamento, com Jerónimo Moniz, nasceu Febo Moniz, que herdou o morgado das Conchas, no Lumiar.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 487.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3266.",
    "Nome": "D. Elvira de Torres de Alarcão"
   }
@@ -48927,6 +49571,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "António Durães instituiu por testamento uma capela na Sé de Lisboa. Escolheu como primeiro administrador Lourenço Martins da Praça e determinou que cada administrador designasse o sucessor. A administração passou mais tarde por Estêvão Eanes da Grã e Leonor Dias.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 479.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3139.",
    "Nome": "António Durães"
   }
@@ -49025,6 +49670,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Brites de Castilho era filha de Fernão de Castilho, natural de Burgos. Casou em Castela com Diogo de Torres, mercador que se estabeleceu em Lisboa e aí instituiu um morgado, segundo o testemunho genealógico citado por Braamcamp Freire.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 482.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3160.",
    "Nome": "Brites de Castilho"
   }
@@ -49347,6 +49993,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "André Gonçalves, filho de Gaspar Gonçalves e de Suzana Antunes, foi nomeado almoxarife de Sintra por D. Manuel em 1501. Foi também juiz das sisas de Colares e escrivão da confraria dos Fiéis de Deus. Em 1544 já era cavaleiro da Ordem de Cristo e administrava a capela instituída pelo tio Duarte Fernandes.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 501–502.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3118.",
    "Nome": "André Gonçalves"
   }
@@ -49571,6 +50218,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Aires Gonçalves de Figueiredo é referido como irmão de Gonçalo de Figueiredo, bispo de Viseu. Segundo a tradição genealógica reproduzida por Braamcamp Freire, apresentou-se para combater na tomada de Ceuta já em idade avançada.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 472.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3091.",
    "Nome": "Aires Gonçalves de Figueiredo"
   }
@@ -49711,6 +50359,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Ana de Torres, filha do mercador Afonso de Torres, casou com Cristóvão de Magalhães, escrivão da Câmara de Lisboa. A casa do casal, junto ao arco do Rossio, serviu de local à celebração de escrituras de compra de rendas pelo pai.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 485–486.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3114.",
    "Nome": "Ana de Torres"
   }
@@ -49879,6 +50528,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Cristóvão de Magalhães casou com Ana de Torres, filha de Afonso de Torres. Sucedeu ao pai, Nuno Fernandes, como escrivão da Câmara de Lisboa. Na sua casa, ao arco do Rossio, foram lavradas escrituras de aquisição de rendas por Afonso de Torres.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 485–486.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3178.",
    "Nome": "Cristóvão de Magalhães"
   }
@@ -50147,6 +50797,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Antónia de Torres, filha de Diogo de Torres e de Beatriz de Castilho, casou com Rodrigo de Meneses. Os pais prometeram-lhe um dote de quinze mil cruzados, registado no alvará régio de 23 de setembro de 1550 referido por Braamcamp Freire.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 489.",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3216.",
    "Nome": "D. Antónia de Torres"
   }
@@ -51296,6 +51947,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Nunes da Cunha casou com Filipa de Mendonça. O epitáfio de Manuel de Vasconcelos, na capela do Esporão da Sé de Évora, identifica o casal como os pais de Luísa de Vilhena, primeira mulher de Manuel e mãe do futuro conde de Figueiró.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 391–392.",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2894.\nBraamcamp Freire, Livro I, Cunhas, linha 1129.",
    "Nome": "João Nunes da Cunha"
   }
@@ -51506,6 +52158,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Martim Pires, senhor de Alvarenga. Braamcamp Freire refere o seu casamento no capítulo «Vasconcelos» e identifica o pai como sogro de Martim Mendes de Vasconcelos no capítulo «Almeidas».\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Vasconcelos», linha 16055, e Livro II, «Almeidas», linhas 23102–23106 das transcrições digitais. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2863.",
    "Nome": "Inês Martins"
   }
@@ -52542,6 +53195,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luísa de Barros foi filha única de Jorge de Barros e viúva de Jorge da Silva, 7.º senhor de Vagos. Sucedeu ao primo Filipe Mendes de Barros e Vasconcelos no morgado da Quinta de Vale de Flores, em Santa Iria da Azóia.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 393.",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2707.",
    "Nome": "D. Luísa de Barros"
   }
@@ -52584,6 +53238,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha primogénita de Joane Mendes de Vasconcelos. Casou com Afonso, senhor de Cascais, de quem foi a segunda mulher. Braamcamp Freire identifica Afonso como filho natural do infante D. João e neto de Inês de Castro.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Vasconcelos», linhas 16624–16627 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2725.",
    "Nome": "D. Maria de Vasconcelos"
   }
@@ -53006,6 +53661,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filho de Mem Rodrigues de Vasconcelos, mestre de Santiago, e irmão de Beatriz de Vasconcelos. Doou à irmã os bens que lhe cabiam pela legítima paterna. D. João I confirmou a doação, que D. Duarte voltou a confirmar por carta de 25 de agosto de 1434.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Vasconcelos», linhas 16419–16432 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2783.",
    "Nome": "Diogo Mendes de Vasconcelos"
   }
@@ -53723,6 +54379,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filipe Mendes de Barros e Vasconcelos foi filho de Joane Mendes de Vasconcelos e de Antónia de Barros. Herdou pela mãe o morgado da Quinta de Vale de Flores. Morreu na batalha de Alcácer Quibir, em 1578, e foi sucedido no morgado pela prima Luísa de Barros.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 393.",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2801.",
    "Nome": "Felipe Mendes de Barros e Vasconcelos"
   }
@@ -54549,6 +55206,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Antónia de Barros foi filha de André de Barros e mulher de Joane Mendes de Vasconcelos. O filho do casal, Filipe Mendes de Barros e Vasconcelos, herdou pela mãe o morgado da Quinta de Vale de Flores, em Santa Iria da Azóia.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 393.",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2528.",
    "Nome": "Antónia de Barros"
   }
@@ -68954,6 +69612,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Primeiro senhor de Bemviver, foi criado do infante D. Henrique, que lhe doou as terras de Bemviver e Sul e a quinta de Roriz, no julgado de Lafões. D. João I confirmou a doação em Almeirim, a 16 de janeiro de 1424. Casou com Teresa de Vasconcelos, filha de Joane Mendes. Braamcamp Freire corrige no capítulo «Vasconcelos» o nome de Catarina, que usara no capítulo «Castros».\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, «Castros», linhas 6537–6542, e «Vasconcelos», linhas 16593–16605 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Castros — segundo capítulo, linha 710.",
    "Nome": "D. Pedro de Castro"
   }
@@ -69587,6 +70246,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Conhecido por Tagarote, serviu em Tânger em 1437 e apoiou o infante D. Pedro. Casou primeiro com Beatriz de Vasconcelos e depois com Mécia da Silveira, filha de Nuno Martins da Silveira. Do segundo casamento não houve descendência.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, segundo capítulo dos «Castros», linhas 6606–6628 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Castros — segundo capítulo, linha 693.",
    "Nome": "D. Fradique de Castro"
   }
@@ -69601,6 +70261,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi nomeado capitão da gente de guerra de Évora por carta de 20 de maio de 1475. Servia na campanha de Castela e acompanhou o conde de Penamacor na ação de Baltanás. Foi bisavô de Fernando de Castro, primeiro conde de Basto.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, segundo capítulo dos «Castros», linhas 6630–6637 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Castros — segundo capítulo, linha 684.",
    "Nome": "D. Diogo de Castro"
   }
@@ -69685,6 +70346,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Joane Mendes de Vasconcelos, quarto senhor do morgado de Soalhães, e primeira mulher de Fradique de Castro, conhecido por Tagarote. Teve duas filhas que professaram e um filho que morreu sem descendência. Braamcamp Freire atribui a sua morte ao marido.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro I, segundo capítulo dos «Castros», linhas 6622–6628 da transcrição digital. https://archive.org/stream/brasesdasalade01braauoft/brasesdasalade01braauoft_djvu.txt",
    "Informação extra": "Braamcamp Freire, Livro I, Castros — segundo capítulo, linha 681.",
    "Nome": "D. Beatriz de Vasconcelos"
   }
@@ -73860,6 +74522,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gil Martins foi o primeiro mestre da Ordem de Cristo, criada no reinado de D. Dinis. Foi sepultado na igreja de Santa Maria do Olival, em Tomar, onde também foram sepultados mestres da Ordem do Templo.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Sousas», e livro II, «Andradas»; Município de Tomar, ficha da Igreja de Santa Maria do Olival.",
    "Localização": "Tomar, igreja de Santa Maria dos Olivais, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1520.\nBraamcamp Freire, Livro II, Andradas, linha 2379.",
    "Nome": "D. Gil Martins"
@@ -73890,6 +74553,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João da Silva foi filho de Aires da Silva. O seu monumento funerário, datado de 1559, ocupa o lado da Epístola da capela-mor da igreja de São Marcos. A figura jacente representa-o com as mãos postas em oração.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 1209; Memórias da Academia das Ciências de Lisboa, estudo do túmulo de João da Silva em São Marcos.",
    "Localização": "Coimbra, São Marcos, capela-mor, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1209. Associação heráldica a rever na validação da ficha.",
    "Nome": "João da Silva, filho de Aires da Silva"
@@ -73922,6 +74586,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Jorge da Silva foi o 7.º senhor de Vagos e casou com Luísa de Barros. Morreu em Alcácer Quibir em 1578. O senhorio de Vagos foi depois confirmado a Diogo da Silva, que regressara do cativeiro.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 393, e livro II, «Silvas».",
    "Localização": "Lisboa, São Domingos, capela de Jesus, lado esquerdo",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1258. Associação heráldica a rever na validação da ficha.",
    "Nome": "Jorge da Silva, morto em Alcácer Quibir"
@@ -73952,6 +74617,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Duarte de Albuquerque Coelho (1591–1658) nasceu em Lisboa e tornou-se capitão-donatário de Pernambuco em 1603. Morreu em Madrid, em 24 de setembro de 1658.\n\nFontes: Braamcamp Freire, Livro II, Albuquerques, linha 1817; BRASILHIS, Universidade de Salamanca, registo 3916.",
    "Localização": "Madrid",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 1817. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Duarte de Albuquerque"
@@ -74043,6 +74709,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Martim Afonso de Melo, guarda-mor régio, está documentado no cargo em 1433. Foi pai de Rui Afonso de Melo, que recebeu o título de conde de Olivença e usou o nome Rodrigo de Melo. Braamcamp Freire situa a sua sepultura na capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3794; BITAGAP, bioid 7194.",
    "Localização": "Évora, igreja dos Lóios, capela-mor, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3794. Associação heráldica a rever na validação da ficha.",
    "Nome": "Martim Afonso de Melo, pai do conde de Olivença"
@@ -74133,6 +74800,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Brás Teles de Meneses casou com Catarina de Faro Henriques e foi pai de Fernão Teles de Meneses. Os túmulos do casal foram instalados no transepto do lado da Epístola da igreja do Convento dos Remédios dos Carmelitas Descalços, em Lisboa, conhecido como Convento dos Marianos.\n\nFontes: Braamcamp Freire, Livro II, Albuquerques, linha 1746.\nBraamcamp Freire, Livro II, Silvas, linha 141; Studia Carmelita, n.º 1, pp. 157–227, disponível no portal de investigação da NOVA.",
    "Localização": "Lisboa, convento de Nossa Senhora dos Remédios dos Carmelitas Descalços (Marianos)",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 1746.\nBraamcamp Freire, Livro II, Silvas, linha 141.",
    "Nome": "Brás Teles de Meneses"
@@ -74179,6 +74847,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João II, rei de Portugal desde 1481, morreu em 1495. O corpo foi inicialmente depositado na Sé de Silves, onde permaneceu até 1499, e depois trasladado para o Mosteiro da Batalha.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3375.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2683.\nBraamcamp Freire, Livro I, Pereiras, linha 2315.\nBraamcamp Freire, Livro I, Sousas, linha 1587.\nBraamcamp Freire, Livro I, Cunhas, linha 898.\nBraamcamp Freire, Livro II, Silvas, linha 568; Geoparque Algarvensis, ficha da Sé de Silves.",
    "Localização": "Sé de Silves, depósito inicial; depois Mosteiro da Batalha",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3375.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2683.\nBraamcamp Freire, Livro I, Pereiras, linha 2315.\nBraamcamp Freire, Livro I, Sousas, linha 1587.\nBraamcamp Freire, Livro I, Cunhas, linha 898.\nBraamcamp Freire, Livro II, Silvas, linha 568.",
    "Nome": "D. João II"
@@ -74209,6 +74878,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernão Teles da Silveira, também referido como Fernão Teles de Meneses, recebeu em 7 de junho de 1630 o título de 1.º conde de Unhão, concedido por Filipe III de Portugal. Braamcamp Freire situa a sua sepultura do lado da Epístola, na capela-mor de São Domingos das Donas, em Santarém.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 1043; Portugal, Dicionário Histórico; Olisipo, n.º 43, 1948.",
    "Localização": "Santarém, São Domingos das Donas, capela-mor, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1043.",
    "Nome": "Fernão Teles da Silveira, 1.º conde de Unhão"
@@ -74285,6 +74955,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rui de Sousa, senhor de Sagres e de Beringel, foi um dos procuradores de D. João II nas negociações do Tratado de Tordesilhas, assinado em 1494. Braamcamp Freire regista a sua sepultura junto à entrada da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3897; Tratado de Tordesilhas, 1494.",
    "Localização": "Évora, igreja dos Lóios, junto à entrada",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3897.",
    "Nome": "Rui de Sousa, senhor de Sagres e Beringel"
@@ -74346,6 +75017,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gualdim Pais († 1195) foi mestre da Ordem do Templo em Portugal. A tradição atribui-lhe a iniciativa de construir a primitiva igreja de Santa Maria do Olival, em Tomar, destinada a acolher as sepulturas dos mestres templários. A sua lápide encontra-se hoje na parede da segunda capela da igreja.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Cunhas», e livro II, «Andradas»; Município de Tomar, ficha da Igreja de Santa Maria do Olival.",
    "Localização": "Tomar, igreja de Santa Maria dos Olivais",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 876.\nBraamcamp Freire, Livro II, Andradas, linha 2380.",
    "Nome": "D. Gualdim Pais"
@@ -74406,6 +75078,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Teresa Martins Teles de Meneses, senhora de Vila do Conde, fundou com o marido, Afonso Sanches, o Mosteiro de Santa Clara. Ambos foram sepultados na igreja do mosteiro. O Arquivo Distrital de Braga conserva um processo setecentista sobre a vida e os milagres atribuídos ao casal.\n\nFontes: Braamcamp Freire, Livro II, Albuquerques, linha 2007; Portal Português de Arquivos, ADB, registo 1311326; Património Cultural, ficha 71210.",
    "Localização": "Vila do Conde, mosteiro de Santa Clara",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 2007.",
    "Nome": "D. Teresa Martins, mulher de Afonso Sanches"
@@ -74421,6 +75094,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Vasco Fernandes César e a mulher, Inês Gonçalves Batavia, instituíram um vínculo em 1556. Num contrato com o Convento da Trindade de Lisboa, estabeleceram uma capela de família com obrigação de missa diária. Braamcamp Freire aponta a capela de Santa Helena, na igreja do Carmo, como local da sua sepultura.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3954; VINCULUM, arquivo do vínculo de Vasco Fernandes César e Inês Gonçalves Batavia.",
    "Localização": "Lisboa, igreja do Carmo, capela de Santa Helena",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3954.",
    "Nome": "Vasco Fernandes César"
@@ -74436,6 +75110,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Afonso Sanches foi filho de D. Dinis. Com a sua mulher, Teresa Martins Teles de Meneses, fundou o Mosteiro de Santa Clara de Vila do Conde, entregue às clarissas. Os túmulos do casal encontram-se na Capela dos Fundadores da igreja do mosteiro.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livros I e II; Património Cultural, ficha 71210; Paróquia de Vila do Conde.",
    "Localização": "Vila do Conde, mosteiro de Santa Clara",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 215.\nBraamcamp Freire, Livro I, Sousas, linha 1405.\nBraamcamp Freire, Livro I, Meneses, linha 415.\nBraamcamp Freire, Livro II, Albuquerques, linha 1775.",
    "Nome": "D. Afonso Sanches"
@@ -74451,6 +75126,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernando da Guerra foi arcebispo de Braga entre 1417 e 1467. D. João I, seu tio, defendeu a sua nomeação numa declaração de 1416, em Santarém. Braamcamp Freire situa a sua sepultura na capela de São Nicolau da Sé de Braga.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Silvas»; BITAGAP, texid 16691.",
    "Localização": "Sé de Braga, capela de São Nicolau",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 398.",
    "Nome": "D. Fernando da Guerra, arcebispo de Braga"
@@ -74496,6 +75172,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Beatriz de Meneses, viúva de Aires Gomes da Silva, entregou aos Jerónimos a capela de São Marcos, instituída por testamento de seu sogro João Gomes da Silva em 1441. Esta capela esteve na origem do mosteiro de São Marcos, em Coimbra. Braamcamp Freire situa a sua sepultura na capela-mor, do lado do Evangelho.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 294; Universidade de Évora, Arquivos.UÉ, registo de autoridade do Mosteiro de São Marcos.",
    "Localização": "Coimbra, mosteiro de São Marcos, capela-mor, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 294. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Beatriz de Meneses, mulher de Aires Gomes da Silva"
@@ -74511,6 +75188,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Diogo da Silva foi o 6.º conde de Portalegre e irmão de João da Silva, capelão-mor. Foi benfeitor do Convento de São José de Ribamar, onde Braamcamp Freire regista a sua sepultura.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 345; Hemeroteca Digital de Lisboa, Boletim Cultural e Estatístico, n.º 3.",
    "Localização": "Convento de São José de Ribamar",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 345. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Diogo da Silva, conde de Portalegre, irmão do capelão-mor"
@@ -74556,6 +75234,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Aires Gomes da Silva foi filho de João Gomes da Silva, que instituiu por testamento a capela de São Marcos em 1441. Casou com Beatriz de Meneses, que, já viúva, confiou a capela aos Jerónimos. Braamcamp Freire transcreveu o epitáfio do seu túmulo, situado do lado da Epístola, no corpo da igreja de São Marcos.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 27; Arquivos.UÉ, registo de autoridade do Mosteiro de São Marcos.",
    "Localização": "Coimbra, mosteiro de São Marcos, corpo da igreja, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 27. Associação heráldica a rever na validação da ficha.",
    "Nome": "Aires Gomes da Silva"
@@ -74571,6 +75250,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Aires da Silva, 5.º senhor de Vagos, foi regedor da Casa da Suplicação. Em 1512 reuniu sob a sua propriedade as duas partes do antigo paço dionisino de Lisboa, edifício que viria a ser conhecido como Palácio Vagos. O seu túmulo encontra-se na capela-mor da igreja de São Marcos, em Coimbra.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Silvas»; Cadernos do Arquivo Municipal de Lisboa, n.º 8.",
    "Localização": "Coimbra, São Marcos, capela-mor, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 24. Associação heráldica a rever na validação da ficha.",
    "Nome": "Aires da Silva, 5.º senhor de Vagos"
@@ -74796,6 +75476,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Diogo Fernandes de Almeida comandou, por ordem de D. João II, uma expedição destinada a restabelecer a obediência de comunidades sujeitas ao pagamento de tributo à Coroa portuguesa, em Marrocos. Tornou-se prior do Crato em 1492. Braamcamp Freire situa a sua sepultura na igreja do Mosteiro de Flor da Rosa.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Almeidas»; Les Sources Inédites de l’Histoire du Maroc, Portugal, tomo I (CHAM).",
    "Localização": "Igreja da Flor da Rosa",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2867. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Diogo Fernandes de Almeida, prior do Crato"
@@ -74811,6 +75492,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Jorge de Almeida foi bispo de Coimbra. Durante o seu episcopado, mandou transferir os restos de D. Sesnando Davides, que estavam numa sepultura rasa no adro da Sé, para uma arca tumular instalada junto da Porta Especiosa. Braamcamp Freire situa a sepultura do próprio bispo na Sé Velha de Coimbra.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro II, «Almeidas»; Universidade de Coimbra, «Arca tumular de Dom Sesnando Davides».",
    "Localização": "Coimbra, Sé Velha",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2959. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Jorge de Almeida, bispo de Coimbra"
@@ -74901,6 +75583,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Miguel de Almeida (1560–1650), 4.º conde de Abrantes, participou na conspiração que levou à Restauração da Independência em 1640. Braamcamp Freire situa a sua sepultura na igreja do Carmo, em Lisboa.\n\nFontes: Braamcamp Freire, Livro II, Almeidas, linha 3014; entrada biográfica «Miguel de Almeida, 4.º conde de Abrantes».",
    "Localização": "Lisboa, igreja do Carmo",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3014. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Miguel de Almeida, conde de Abrantes"
@@ -75011,6 +75694,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Miguel Leitão de Andrade (1555–1630), comendador da Ordem de Cristo, foi feito prisioneiro na batalha de Alcácer Quibir, em 1578, e resgatado posteriormente. Publicou em 1629 a Miscellanea do sítio de Nossa Senhora da Luz do Pedrógão Grande. As fontes citadas por Braamcamp Freire situam a sua sepultura na casa do capítulo de São Domingos, em Lisboa.\n\nFontes: Braamcamp Freire, Livro II, Andradas, linha 2606; Miguel Leitão de Andrade, Miscellanea, 1629; descrição bibliográfica da Livraria Sá da Costa.",
    "Localização": "Lisboa, São Domingos, casa do capítulo (segundo os autores citados)",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2606. Associação heráldica a rever na validação da ficha.\nOcorrências reunidas de Brasões da Sala de Sintra\nBraamcamp Freire, Livro II, Albuquerques, linha 2204.",
    "Nome": "Miguel Leitão de Andrade"
@@ -75087,6 +75771,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi mulher de Diogo Fernandes de Almeida, partidário de D. António, prior do Crato. Braamcamp Freire refere, com reserva, que Maria, o marido e o pai deste foram sepultados na ermida da Conceição de Oeiras.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», linhas 19639–19648 da transcrição digital. https://archive.org/stream/brasesdasalade00braa/brasesdasalade00braa_djvu.txt",
    "Localização": "Oeiras, ermida da Conceição (atribuição referida)",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3373.",
    "Nome": "Maria da Frágoa, mulher de Diogo Fernandes de Almeida"
@@ -75160,6 +75845,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Constança de Castro, filha de Álvaro de Castro, casou com Fernão de Melo, alcaide-mor de Évora. Braamcamp Freire situa a sepultura de Constança na igreja de São Francisco de Évora, à esquerda da entrada, onde também regista o enterramento do marido.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3251; Repositório da NOVA, genealogia dos Castros; António Maria Vasconcelos, Biblioteca Digital da FLUP.",
    "Localização": "Évora, São Francisco, à esquerda da entrada",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3251.",
    "Nome": "D. Constança de Castro, mulher de Fernão de Melo"
@@ -75175,6 +75861,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco de Melo (1588–1645) foi 3.º marquês de Ferreira, 4.º conde de Tentúgal e condestável de Portugal. Apoiou a mudança dinástica de 1640. Braamcamp Freire situa a sua sepultura na igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3300; entrada biográfica «Francisco de Melo, 3.º marquês de Ferreira».",
    "Localização": "Évora, igreja dos Lóios",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3300. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Francisco de Melo, 3.º marquês de Ferreira"
@@ -75190,6 +75877,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor de Noronha, filha mais velha do conde da Atalaia, casou com Álvaro de Ataíde. Uma mercê régia habilitou-a a suceder nos bens da casa da Castanheira apesar das limitações da Lei Mental. Braamcamp Freire situa a sua sepultura no claustro do Convento de Cristo, em Tomar.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Melos, linha 3400.",
    "Localização": "Tomar, Convento de Cristo, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3400.",
    "Nome": "D. Leonor de Noronha, primeira mulher de Álvaro de Ataíde"
@@ -75220,6 +75908,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís Ambrósio Álvares Pereira de Melo (1679–1700) foi o 2.º duque do Cadaval. Nasceu em Lisboa e morreu em Évora. A sua sepultura situa-se no jazigo dos duques do Cadaval, na igreja de São João Evangelista, conhecida como igreja dos Lóios.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3409; Portugal, Dicionário Histórico, entrada «D. Luísa, 2.ª duquesa de Cadaval».",
    "Localização": "Évora, igreja dos Lóios, capela-mor, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3409. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Luís Ambrósio de Melo, 2.º duque do Cadaval"
@@ -75235,6 +75924,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor de Melo foi filha de João Afonso de Aguiar e de Isabel de Melo, esta filha do primeiro alcaide-mor de Serpa. Casou com Gomes de Figueiredo, armador-mor de D. Afonso V. A campa do casal ficava no cruzeiro da igreja do Espinheiro, em Évora.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Melos, linha 3398.",
    "Localização": "Évora, convento do Espinheiro, cruzeiro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3398. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Leonor de Melo, mulher de Gomes de Figueiredo"
@@ -75265,6 +75955,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Duarte Fernandes foi vigário da igreja de São Martinho de Sintra. No testamento de 1535 instituiu uma capela e confiou a administração ao sobrinho André Gonçalves. Foi sepultado na capela-mor de São Martinho, onde Braamcamp Freire examinou a sua lápide.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», pp. 501–502.",
    "Localização": "Sintra, igreja de São Martinho, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3550.",
    "Nome": "Duarte Fernandes"
@@ -75280,6 +75971,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João de Bragança foi nomeado bispo de Viseu em 1599. Filho de Eugénia de Bragança, viveu durante parte da sua vida em Vila Viçosa. Morreu em Évora e foi sepultado na casa do capítulo do Convento dos Lóios.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3366; Memória histórica sobre a fundação da Sé de Évora e suas antiguidades; Memórias de Vila Viçosa, n.º 33.",
    "Localização": "Évora, convento dos Lóios, casa do capítulo",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3366.",
    "Nome": "D. João de Bragança, bispo de Viseu"
@@ -75310,6 +76002,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Joaquim Inácio da Cruz Sobral foi administrador-geral da Alfândega dos Açúcares e conselheiro do Conselho da Fazenda. Recebeu em 1771 o senhorio honorífico de Sobral de Monte Agraço e em 1776 o alvará para instituir um morgado. Braamcamp Freire situa a sua sepultura na capela-mor da igreja de Santa Isabel, em Lisboa.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3724; Manuel José Benavente Rodrigues, tese, ISCTE.",
    "Localização": "Lisboa, igreja de Santa Isabel, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3724.",
    "Nome": "Joaquim Inácio da Cruz Sobral"
@@ -75340,6 +76033,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Constantino de Bragança (1528–1575) foi filho de Jaime, 4.º duque de Bragança, e de Leonor de Mendonça. Representou D. João III numa missão diplomática em França e foi nomeado 7.º vice-rei da Índia em 1558, durante a regência de D. Catarina. Braamcamp Freire regista a sua sepultura na capela-mor do Convento de Nossa Senhora dos Remédios, em Évora.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos» e «Retoques»; Portugal, Dicionário Histórico.",
    "Localização": "Évora, convento de Nossa Senhora dos Remédios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4021.\nBraamcamp Freire, Livro I, Melos, linha 3253.",
    "Nome": "D. Constantino de Bragança"
@@ -75355,6 +76049,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Isabel de Meneses, condessa de Olivença, esteve em Tânger com a filha, enquanto o conde exercia o governo da praça. Braamcamp Freire situa a sua sepultura na capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3341; Júlio de Castilho, Lisboa Antiga.",
    "Localização": "Évora, igreja dos Lóios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3341.",
    "Nome": "D. Isabel de Meneses, condessa de Olivença"
@@ -75385,6 +76080,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco de Melo, 2.º marquês de Ferreira e 2.º conde de Tentúgal, casou com Eugénia de Bragança. A união reforçou a proximidade entre os marqueses de Ferreira e a Casa de Bragança. Braamcamp Freire regista a sua sepultura na igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3299; Mafalda Soares da Cunha, estudo sobre alianças senhoriais, Universidade de Évora.",
    "Localização": "Évora, igreja dos Lóios",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3299. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Francisco de Melo, 2.º marquês de Ferreira"
@@ -75400,6 +76096,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rodrigo de Melo foi o primeiro conde de Tentúgal e o primeiro marquês de Ferreira. Filho de Álvaro de Portugal e de Filipa de Melo, viveu em Castela durante o exílio da família na sequência da perseguição à Casa de Bragança no reinado de D. João II. Braamcamp Freire situa a sua sepultura na igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3491; Enciclopédia Virtual da Expansão Portuguesa, NOVA FCSH; Humanitas, vol. 46.",
    "Localização": "Évora, igreja dos Lóios",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3491. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Rodrigo de Melo, 1.º marquês de Ferreira"
@@ -75415,6 +76112,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luísa Moniz de Torres foi filha e herdeira de Febo Moniz de Torres e de Filipa Coutinho. Casou com o primo Francisco de Sampaio, 9.º senhor de Vila Flor. Braamcamp Freire situa a sua sepultura na capela dos Monizes da igreja do Carmo, em Lisboa.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 487.",
    "Localização": "Lisboa, igreja do Carmo, capela dos Monizes",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3415.",
    "Nome": "D. Luísa Moniz de Torres"
@@ -75460,6 +76158,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Felipa de Melo casou com Álvaro de Portugal, da linhagem dos senhores de Ferreira e de Tentúgal. O casal está documentado em Castela, onde Álvaro viveu no desterro. Braamcamp Freire associa a sepultura de Felipa à capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos»; Francisco Rodríguez Marín, Boletín de la Real Academia Española; «Las dignidades de los Colón en las casas…», Biblioteca del Congreso Nacional de Chile.",
    "Localização": "Évora, igreja dos Lóios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3278. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Felipa de Melo, mulher de Álvaro de Portugal"
@@ -75475,6 +76174,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Violante de Távora foi a segunda mulher de Álvaro de Ataíde, senhor da Castanheira. Está documentada na constituição de um morgado ligado à sucessão da Casa dos Ataídes. Braamcamp Freire situa a sua sepultura no claustro do Convento de Cristo, em Tomar.\n\nFontes: Maria Leonor García da Cruz, Universidade de Lisboa; Braamcamp Freire, livro I, «Melos».",
    "Localização": "Tomar, Convento de Cristo, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3514.",
    "Nome": "D. Violante de Távora, segunda mulher de Álvaro de Ataíde"
@@ -75565,6 +76265,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João de Castro (1500–1548) foi o 4.º vice-rei da Índia. Morreu em Goa, onde foi inicialmente sepultado na igreja de São Francisco. Os seus restos mortais foram depois trasladados para Portugal e depositados na capela dos Castros, no Convento de São Domingos de Benfica, em Lisboa.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos»; Revista Militar, n.º 2503/2504; VINCULUM, NOVA FCSH.",
    "Localização": "Lisboa, São Domingos de Benfica, capela dos Castros",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3367.",
    "Nome": "D. João de Castro, vice-rei da Índia"
@@ -75580,6 +76281,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Brites de Meneses casou com Rodrigo de Melo, 1.º conde de Tentúgal e 1.º marquês de Ferreira. Braamcamp Freire situa a sua sepultura na igreja do Convento de São João Evangelista, conhecida como igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3242; entrada biográfica «Rodrigo de Melo, 1.º Marquês de Ferreira».",
    "Localização": "Évora, igreja dos Lóios",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3242.",
    "Nome": "D. Brites de Meneses, marquesa de Ferreira"
@@ -75595,6 +76297,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João de Melo e Castro foi arcebispo de Braga entre 1566 e 1567. Braamcamp Freire situa a sua sepultura no lado do Evangelho da capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3369; III Congresso Histórico de Guimarães, D. Manuel e a sua época, lista dos arcebispos de Braga.",
    "Localização": "Évora, igreja dos Lóios, capela-mor, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3369. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. João de Melo, arcebispo de Braga"
@@ -75625,6 +76328,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Jorge de Melo foi bispo da Guarda e promoveu, em 1518, a fundação do convento feminino de São Bernardo, em Portalegre, dedicado a Nossa Senhora da Conceição. O seu túmulo renascentista encontra-se na igreja do convento e é atribuído ao escultor Nicolau Chanterenne.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos»; Património Cultural, ficha 71143; Turismo de Portugal, «Convento de São Bernardo».",
    "Localização": "Mosteiro de São Bernardo de Portalegre, capela da Conceição",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3386. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Jorge de Melo, bispo da Guarda"
@@ -75640,6 +76344,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rodrigo de Melo, conde de Olivença, assumiu a capitania e o governo de Tânger após a conquista portuguesa da cidade em 1471. Braamcamp Freire situa a sua sepultura na capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3492; Júlio de Castilho, Lisboa Antiga; entrada biográfica «Rodrigo de Melo, Conde de Olivença».",
    "Localização": "Évora, igreja dos Lóios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3492. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Rodrigo de Melo, conde de Olivença"
@@ -75655,6 +76360,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernando de Ataíde, 7.º senhor de Povos, foi filho de Pedro de Ataíde e de Filipa de Castelo Branco. Fundou o estabelecimento religioso de Nossa Senhora de Subserra, na Castanheira, cuja história remonta à bula de 15 de agosto de 1520. Braamcamp Freire situa a sua sepultura na capela-mor do mosteiro.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos»; CIRA Boletim Cultural, n.º 15, Município de Vila Franca de Xira.",
    "Localização": "Castanheira, mosteiro de Nossa Senhora de Subserra, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3284.",
    "Nome": "D. Fernando de Ataíde, fundador de Subserra"
@@ -75700,6 +76406,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro Vaz de Melo foi regedor da Casa do Cível e recebeu de D. Afonso V o título de conde da Atalaia em 1466. Casou com Maria de Noronha. Morreu em Lisboa a 24 de agosto de 1478 e foi sepultado na antiga igreja do Convento de São Domingos.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 417.",
    "Localização": "Lisboa, antiga igreja de São Domingos",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3477. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Pedro de Melo, conde da Atalaia"
@@ -75715,6 +76422,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernão de Melo foi alcaide-mor de Évora, cargo que também exerceu o seu pai, Vasco Martins de Melo. Casou com Constança de Castro, filha de Álvaro de Castro. Braamcamp Freire situa a sua sepultura na igreja de São Francisco de Évora, à esquerda da entrada.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3576; António Maria Vasconcelos, Biblioteca Digital da Faculdade de Letras da Universidade do Porto; Repositório da NOVA.",
    "Localização": "Évora, São Francisco, à esquerda da entrada",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3576. Associação heráldica a rever na validação da ficha.",
    "Nome": "Fernão de Melo, alcaide-mor de Évora"
@@ -75730,6 +76438,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Joana de Portugal, filha de D. Afonso V, recolheu-se ao Convento de Jesus, da Ordem Dominicana, em Aveiro. Morreu a 12 de maio de 1490 e foi sepultada no convento, onde hoje funciona o Museu de Aveiro. É padroeira da cidade e da diocese.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3670; Município de Aveiro, Museu de Aveiro | Santa Joana.",
    "Localização": "Aveiro, mosteiro de Jesus, coro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3670.",
    "Nome": "Infanta D. Joana, filha de D. Afonso V"
@@ -75745,6 +76454,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Margarida de Vilhena casou com Martim Afonso de Melo e foi mãe do futuro conde de Olivença. Em 1449, recebeu uma carta de padrão relativa ao preço de uma herdade que D. Duarte lhe comprara. Braamcamp Freire situa a sua sepultura do lado da Epístola da capela-mor da igreja dos Lóios, em Évora.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Melos, linha 3424.",
    "Localização": "Évora, igreja dos Lóios, capela-mor, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3424.",
    "Nome": "D. Margarida de Vilhena, mãe do conde de Olivença"
@@ -75760,6 +76470,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "José de Melo foi arcebispo de Évora entre 1611 e 1633. A sua nomeação em 1611 insere-se na sucessão de prelados que governaram a arquidiocese durante a dinastia filipina. Braamcamp Freire situa a sua sepultura na igreja de Nossa Senhora dos Remédios, em Évora, na parede do lado do Evangelho.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos»; Francisco Lourenço Vaz e Maria do Céu Rego, Anuario de Historia Regional y de las Fronteras, vol. 24, n.º 1; Al-Madan Online, n.º 21.",
    "Localização": "Évora, igreja de Nossa Senhora dos Remédios, parede do lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3391. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. José de Melo, arcebispo de Évora"
@@ -75775,6 +76486,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gomes de Figueiredo foi cavaleiro da casa de D. Afonso V e exerceu o ofício de armador-mor. D. João II confirmou-lhe em 1482 o cargo de contador de Évora, Estremoz e Portalegre. Foi ainda vedor da casa do príncipe D. Afonso. Foi sepultado com a mulher, Leonor de Melo, no cruzeiro da igreja do Espinheiro, em Évora.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos», com remissões para as chancelarias régias.",
    "Localização": "Évora, convento do Espinheiro, cruzeiro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3637.",
    "Nome": "Gomes de Figueiredo"
@@ -75790,6 +76502,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Eugénia de Bragança casou com Francisco de Melo, futuro 2.º marquês de Ferreira. Foi mãe de João de Bragança, nomeado bispo de Viseu. Braamcamp Freire situa a sua sepultura na igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3271; Memórias de Vila Viçosa, n.º 33; Mafalda Soares da Cunha, Universidade de Évora.",
    "Localização": "Évora, igreja dos Lóios",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3271.",
    "Nome": "D. Eugénia de Bragança"
@@ -75850,6 +76563,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Inês de Castro foi mãe de Francisco de Melo, 1.º conde de Assumar. Uma inscrição identifica-a como Inês de Castro e o epitáfio paterno usa a forma Brites de Castro. Braamcamp Freire situa a sua sepultura na capela-mor da igreja de Nossa Senhora dos Remédios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3326; entrada histórica «Conde de Assumar».",
    "Localização": "Évora, convento de Nossa Senhora dos Remédios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3326.",
    "Nome": "D. Inês de Castro, mãe do conde de Assumar (Brites na segunda inscrição)"
@@ -75895,6 +76609,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor de Noronha casou com Fernando de Ataíde, 7.º senhor de Povos. O casal é referido na história da fundação do Mosteiro de Nossa Senhora de Subserra, na Castanheira. Braamcamp Freire situa a sua sepultura na capela-mor do mosteiro.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3399; Município de Vila Franca de Xira, CIRA Boletim Cultural, n.º 15.",
    "Localização": "Castanheira, mosteiro de Nossa Senhora de Subserra, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3399.",
    "Nome": "D. Leonor de Noronha, mulher de Fernando de Ataíde"
@@ -75925,6 +76640,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gonçalo Mendes de Sousa, nobre português do século XIII, morreu a 25 de abril de 1243. Foi sepultado no Mosteiro de Alcobaça. Braamcamp Freire localiza o enterramento no claustro.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1525; Beyond the Border, e-Journal of Portuguese History, vol. 12, n.º 1, com remissão para Sottomayor-Pizarro.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1525. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Gonçalo Mendes de Sousa"
@@ -75955,6 +76671,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Henrique Joanes de Santarém é identificado pela sua ligação a Santarém na inscrição funerária do claustro de Alcobaça. O epitáfio situa o óbito no dia da Anunciação, na Era Hispânica de 1286, correspondente ao ano de 1248.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1950.",
    "Nome": "Henrique Joanes de Santarém"
@@ -75985,6 +76702,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rodrigo Mendes é mencionado nas inscrições funerárias do claustro do Mosteiro de Alcobaça. O epitáfio regista que morreu em outubro da Era Hispânica de 1300, correspondente ao ano de 1262.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4275.\nBraamcamp Freire, Livro I, Sousas, linha 2169.",
    "Nome": "Rodrigo Mendes"
@@ -76000,6 +76718,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Elvira Peres exerceu a função de ama régia, título inscrito na sua memória funerária no claustro de Alcobaça. A data da Era Hispânica corresponde a 1263. A transcrição de Braamcamp Freire apresenta uma leitura do numeral do rei incompatível com essa data, pelo que a identificação do monarca fica em aberto.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1845.",
    "Nome": "Elvira Peres, ama régia"
@@ -76015,6 +76734,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernando Raimundes de Rio de Moinhos morreu de forma violenta, segundo o epitáfio transcrito por Braamcamp Freire. A inscrição foi registada no claustro de Alcobaça e indica a Era Hispânica de 1285, correspondente a 1247.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1866.",
    "Nome": "Fernando Raimundes de Rio de Moinhos"
@@ -76030,6 +76750,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Henriques de Portocarreiro tem a sua morte registada numa inscrição do claustro do Mosteiro de Alcobaça. A leitura publicada por Braamcamp Freire dá a Era Hispânica de 1272, correspondente a 1234.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4225.\nBraamcamp Freire, Livro I, Sousas, linha 1982.",
    "Nome": "João Henriques de Portocarreiro"
@@ -76121,6 +76842,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luís de Brito Nogueira, administrador do morgado de Santo Estêvão, fundou em 1519 com a mulher, Joana de Ataíde, o Mosteiro de Nossa Senhora da Rosa, em Lisboa, para religiosas dominicanas. Braamcamp Freire situa a sua sepultura diante da porta da igreja do mosteiro.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 2030; Torre do Tombo, inventário do Mosteiro de Nossa Senhora da Rosa de Lisboa; Olisipo, n.º 89.",
    "Localização": "Lisboa, igreja do mosteiro da Rosa, frente à porta",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2030.",
    "Nome": "Luís de Brito Nogueira"
@@ -76136,6 +76858,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro Estêvão de Leirena foi pai de Elvira Peres. O epitáfio transcrito por Braamcamp Freire, no claustro do Mosteiro de Alcobaça, identifica os dois e regista que ali repousavam.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2129.",
    "Nome": "Pedro Estêvão de Leirena"
@@ -76166,6 +76889,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gonçalo, identificado como mestre e monge de Alcobaça, tem um epitáfio no claustro do mosteiro. A inscrição regista o óbito na Era Hispânica de 1278, correspondente a 1240.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2097.",
    "Nome": "Mestre Gonçalo, monge de Alcobaça"
@@ -76197,6 +76921,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Lopo Dias de Sousa foi mestre da Ordem de Cristo. Um documento de 10 de novembro de 1410 regista a sua intervenção, enquanto mestre, num assunto relativo ao concelho de Tomar. Braamcamp Freire associa o seu enterramento ao Convento de Cristo e refere a capela de Nossa Senhora.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1616; BITAGAP, texid 16684.",
    "Localização": "Tomar, Convento de Cristo, igreja; depois capela de Nossa Senhora",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1616. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Lopo Dias de Sousa, mestre de Cristo"
@@ -76212,6 +76937,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Urraca Joanes Coelho foi filha de João Soares Coelho e mulher de Soeiro Mendes, segundo o seu epitáfio. A inscrição do claustro de Alcobaça data o óbito na Era Hispânica de 1320, correspondente a 1282.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1788.",
    "Nome": "D. Urraca Joanes Coelho"
@@ -76227,6 +76953,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Elvira Gonçalves casou com Garcia Mendes. O vínculo conjugal consta do seu epitáfio latino, transcrito por Braamcamp Freire entre as inscrições funerárias do claustro do Mosteiro de Alcobaça. A inscrição data o óbito pela Era Hispânica.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Sousas, linha 1478.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1478.",
    "Nome": "D. Elvira Gonçalves, mulher de Garcia Mendes"
@@ -76242,6 +76969,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maior Mendes foi mulher de Pedro, identificado no epitáfio apenas pelo nome próprio. A leitura corrigida publicada por Braamcamp Freire admite a variante Maia para o seu nome. A inscrição, no claustro de Alcobaça, data o óbito na Era Hispânica de 1246, correspondente a 1208.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1646.",
    "Nome": "D. Maior Mendes, mulher de D. Pedro"
@@ -76272,6 +77000,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Branca foi filha de Constança Mendes de Sousa. A documentação citada por Braamcamp Freire regista a escolha do Convento de São Domingos de Santarém para o seu enterramento, junto da mãe. A passagem refere a disposição funerária.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Sousas, linha 1441.",
    "Localização": "Santarém, São Domingos, junto da mãe (Disposição de sepultamento)",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1441.",
    "Nome": "D. Branca, filha de Constança Mendes de Sousa"
@@ -76287,6 +77016,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Garcia Mendes foi filho do conde Mendo e pai do conde Gonçalo, segundo o seu epitáfio latino. Casou com Elvira Gonçalves, também documentada numa inscrição do claustro do Mosteiro de Alcobaça.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Sousas, linha 1517.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1517.",
    "Nome": "D. Garcia Mendes"
@@ -76302,6 +77032,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Sancha Fernandes foi filha de Fernando Guterres, identificado no epitáfio como oriundo da Galiza. A inscrição do claustro de Alcobaça data a morte na Era Hispânica de 1277, correspondente a 1239.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1766.",
    "Nome": "D. Sancha Fernandes, filha de Fernando Guterres"
@@ -76347,6 +77078,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Afonso é identificado na sua inscrição funerária como filho de D. Afonso III, rei de Portugal. Braamcamp Freire inclui o epitáfio na relação das inscrições do claustro de Alcobaça.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1960.",
    "Nome": "João Afonso, filho de D. Afonso III"
@@ -76362,6 +77094,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Domingos foi abade do Mosteiro de Alcobaça. A inscrição do claustro refere-o como antigo abade à data da morte e situa o óbito no dia de São Vicente, na Era Hispânica de 1340, correspondente ao ano de 1302.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1469.",
    "Nome": "D. Domingos, antigo abade de Alcobaça"
@@ -76392,6 +77125,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro Eanes de Portel foi filho de João Peres de Aboim e está documentado nos atos relativos à Ordem do Hospital e à Comenda de Marmelar. A tradição citada por Braamcamp Freire situa a sua sepultura na Vera Cruz de Marmelar. O autor declarou não ter encontrado vestígios do túmulo.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1750; A Comenda de Marmelar. Corpus Documental (1258–1640), Militarium Ordinum Analecta, 16.",
    "Localização": "Mosteiro da Vera Cruz do Marmelar (Atribuição transmitida. Freire diz que não encontrou vestígios do túmulo)",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1750.",
    "Nome": "D. Pedro Eanes de Portel"
@@ -76437,6 +77171,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Peres de Aboim foi trovador e rico-homem da corte de D. Afonso III. Regressou com o então conde de Bolonha a Portugal em 1245 e exerceu os cargos de alferes e de mordomo-mor. Foi senhor de Portel e está sepultado na igreja da Vera Cruz de Marmelar.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Sousas»; NOVA FCSH, Cantigas Medievais Galego-Portuguesas; Município de Vila Verde, «D. João Peres de Aboim».",
    "Localização": "Mosteiro da Vera Cruz do Marmelar, igreja, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1570.",
    "Nome": "D. João de Aboim"
@@ -76452,6 +77187,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Senhorinha foi abadessa na região de Basto, onde a tradição hagiográfica a apresenta como sucessora da tia, Godinha. A antiga igreja de São Jorge, hoje dedicada a Santa Senhorinha, conserva a memória do seu culto e do seu enterramento.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 2195; Santuário de Santa Senhorinha, «Santa Godinha de Basto».",
    "Localização": "Basto, igreja de Santa Senhorinha",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2195.",
    "Nome": "Santa Senhorinha"
@@ -76467,6 +77203,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Constança Mendes de Sousa foi uma nobre portuguesa do século XIII. Casou com Pedro Martins de Portel e foi mãe de João. Braamcamp Freire liga a sua memória funerária ao Convento de São Domingos, em Santarém, e regista a disposição para que a filha Branca fosse sepultada junto dela.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1461; Repositório da NOVA, estudo sobre a família dos Sousas.",
    "Localização": "Santarém, convento de São Domingos",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1461. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Constança Mendes de Sousa"
@@ -76497,6 +77234,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria Egas foi mãe de Afonso Peres, conforme a inscrição funerária transcrita por Braamcamp Freire. A lápide fazia parte do conjunto epigráfico do claustro do Mosteiro de Alcobaça e registava o óbito pela Era Hispânica.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Sousas, linha 1681.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1681.",
    "Nome": "D. Maria Egas"
@@ -76512,6 +77250,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Marinha Afonso de Arganil casou com João Peres de Aboim, senhor de Portel. O casal concedeu à Ordem do Hospital o padroado ligado à igreja da Vera Cruz de Marmelar. Braamcamp Freire regista que foi sepultada junto do marido.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1704; Ana Pagará e Nuno Vassal, Igreja de Vera Cruz de Marmelar.",
    "Localização": "Vera Cruz do Marmelar, junto do marido",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1704.",
    "Nome": "D. Marinha Afonso, mulher de João de Aboim"
@@ -76542,6 +77281,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Grácia, que alguns estudos identificam como Grácia Froes, é apontada como mãe de Pedro Afonso, conde de Barcelos, filho de D. Dinis. Braamcamp Freire associa o seu enterramento a uma capela da charola da Sé de Lisboa.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1526; Revista Brathair, estudo sobre Pedro Afonso e a sua produção cronística.",
    "Localização": "Sé de Lisboa, capela da charola",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1526.",
    "Nome": "D. Grácia, mãe do conde de Barcelos"
@@ -76557,6 +77297,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Elvira Peres foi filha de Pedro Estêvão de Leirena. Uma inscrição do claustro do Mosteiro de Alcobaça regista o repouso de ambos e identifica expressamente a relação entre pai e filha.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1846.",
    "Nome": "Elvira Peres, filha de Pedro Estêvão de Leirena"
@@ -76572,6 +77313,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Joana de Ataíde de Sousa, com o marido Luís de Brito Nogueira, fundou em 1519 o Mosteiro de Nossa Senhora da Rosa, em Lisboa. A comunidade feminina pertencia à Ordem dos Pregadores. Braamcamp Freire situa a sua sepultura diante da porta da igreja do mosteiro.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1549; Torre do Tombo, inventário do Mosteiro de Nossa Senhora da Rosa de Lisboa.",
    "Localização": "Lisboa, igreja do mosteiro da Rosa, frente à porta",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1549. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Joana de Ataíde de Sousa, mulher de Luís de Brito Nogueira"
@@ -76602,6 +77344,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro Afonso, conde de Barcelos, foi filho de D. Dinis. É associado à composição do Livro de Linhagens, também conhecido como Nobiliário do Conde D. Pedro. Foi sepultado na igreja do Mosteiro de São João de Tarouca.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 1737; Museu de Lamego, ficha «Arca Tumular»; O Occidente, n.º 62, 19 de março de 1881.",
    "Localização": "Mosteiro de São João de Tarouca",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1737.",
    "Nome": "D. Pedro Afonso, conde de Barcelos"
@@ -76617,6 +77360,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Soeiro Gonçalves é identificado numa inscrição funerária do claustro de Alcobaça, juntamente com um filho cujo nome surge abreviado como N. Soares. A inscrição assinala o dia da morte pelo calendário romano.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 522–523.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2201.",
    "Nome": "Soeiro Gonçalves"
@@ -76662,6 +77406,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Joana de Castela, filha natural de Henrique II de Castela, casou com o infante Dinis de Portugal, filho de D. Pedro I e de Inês de Castro. Foi mãe de Pedro de Portugal, conhecido por o de Colmenarejo. Braamcamp Freire situa a sua sepultura na capela dos Quatro Altares do Mosteiro de Guadalupe.\n\nFontes: Braamcamp Freire, Livro I, Eças, linha 322; Boletín del Instituto de Estudios Giennenses, «Un soldado de la conquista: don Pedro de Portugal y Navarra».",
    "Localização": "Guadalupe, Espanha, mosteiro, capela dos Quatro Altares",
    "Informação extra": "Braamcamp Freire, Livro I, Eças, linha 322.",
    "Nome": "D. Joana, mulher do infante D. Dinis"
@@ -76692,6 +77437,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "António de Castelo Branco foi bisneto de Nuno Vasques de Castelo Branco, que instituiu em 1442 um morgado com sede na quinta da família em Santa Iria da Azóia. Fundou junto à quinta o Convento de Nossa Senhora da Conceição, destinado aos capuchos, e planeou nele os jazigos da família. Braamcamp Freire situa a sua sepultura na capela-mor.\n\nFontes: Braamcamp Freire, Livro I, Retoques, linha 4013.\nBraamcamp Freire, Livro I, Cunhas, linha 809; Projeto VINCULUM, Universidade de Évora, publicação de 2025, p. 94 do PDF.",
    "Localização": "Santa Iria da Azóia, convento da Conceição de Capuchos, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Retoques, linha 4013.\nBraamcamp Freire, Livro I, Cunhas, linha 809.",
    "Nome": "D. António de Castelo Branco"
@@ -76707,6 +77453,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Afonso Teles de Meneses († 1230) foi um nobre castelhano, fundador de Alburquerque e do mosteiro cisterciense de Palazuelos. Em 1225, com a sua segunda mulher, Teresa Sanches, estabeleceu normas para a administração de um hospital e para o acolhimento dos seus enfermos. Foi sepultado no mosteiro de Palazuelos.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Meneses»; Nuno Miguel Silva Campos, Universidade de Évora; Arqueologia & História, «Genealogia da fundadora de Vila do Conde».",
    "Localização": "Mosteiro de Palazuelos, junto a Dueñas, Espanha",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 417.",
    "Nome": "D. Afonso Teles, fundador de Alburquerque"
@@ -76722,6 +77469,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Leonor de Meneses foi filha de Pedro de Meneses, primeiro capitão português de Ceuta e conde de Viana, e da sua primeira mulher, Margarida de Miranda. Casou com Fernando de Noronha. Braamcamp Freire situa a sua campa junto ao túmulo do pai na igreja da Graça, em Santarém.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Meneses».",
    "Localização": "Santarém, igreja da Graça, campa junto ao túmulo do pai",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 506. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Leonor de Meneses, filha do conde de Viana"
@@ -76737,6 +77485,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Mateus da Cunha foi o 7.º senhor de Pombeiro. O seu túmulo, instalado num arco na parede da capela-mor da igreja matriz de Pombeiro da Beira, integra o conjunto de monumentos funerários classificados da igreja.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 1207; Município de Arganil, ficha «Túmulo de Mateus da Cunha»; Turismo Região de Coimbra.",
    "Localização": "Pombeiro da Beira, igreja matriz, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1207. Associação heráldica a rever na validação da ficha.",
    "Nome": "Mateus da Cunha"
@@ -76752,6 +77501,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Lopo Fernandes Pacheco foi um dos principais homens de confiança de D. Afonso IV. O túmulo encontra-se na capela de São Cosme e São Damião, no deambulatório da Sé de Lisboa, junto ao da mulher, Maria de Vilalobos.\n\nFontes: Braamcamp Freire, Livro I, Sousas, linha 2023.\nBraamcamp Freire, Livro I, Cunhas, linha 1158.\nBraamcamp Freire, Livro I, Meneses, linha 616; Medievalista, «Lopo Fernandes Pacheco: um valido de D. Afonso IV».",
    "Localização": "Sé de Lisboa, capela de São Cosme e São Damião",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 2023.\nBraamcamp Freire, Livro I, Cunhas, linha 1158.\nBraamcamp Freire, Livro I, Meneses, linha 616.",
    "Nome": "Lopo Fernandes Pacheco"
@@ -76767,6 +77517,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Afonso Telo de Meneses, conde de Ourém e 4.º conde de Barcelos, apoiou com a mulher, Guiomar de Vilalobos, a construção da igreja da Graça em Santarém. A capela-mor conserva a memória funerária do casal, documentada pelo seu epitáfio.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 497; Município de Santarém, Igreja de Nossa Senhora da Graça; BITAGAP, texid 20322.",
    "Localização": "Santarém, igreja da Graça, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 497. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. João Afonso Telo de Meneses, conde de Ourém"
@@ -76827,6 +77578,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Gonçalo Camelo Sendeiro integrou a casa de D. João II. O seu epitáfio, transcrito por Braamcamp Freire, regista que partilhou a sepultura com a mulher, Margarida Álvares. O túmulo encontrava-se no convento de Nossa Senhora da Conceição, em Matosinhos.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Cunhas».",
    "Localização": "Matosinhos, convento de Nossa Senhora da Conceição, junto ao altar de Santo António",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1094.",
    "Nome": "Gonçalo Camelo Sendeiro"
@@ -76872,6 +77624,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Diogo de Meneses casou com Violante de Castro e foi pai de Isabel de Castro e de Francisco de Meneses. As inscrições da igreja matriz do Louriçal documentam a presença funerária da família. A lápide de Diogo, do lado da Epístola no cruzeiro, regista um depósito enquanto se preparava a sua capela.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 116–117.",
    "Localização": "Louriçal, matriz de Santiago, cruzeiro, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 442. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Diogo de Meneses, das sepulturas do Louriçal"
@@ -76887,6 +77640,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Afonso Peres exerceu o cargo de pretor de Torres Vedras, assim designado no epitáfio latino transcrito por Braamcamp Freire. O índice do volume identifica a função como alcaide. A inscrição funerária foi registada no claustro do Mosteiro de Alcobaça.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Sousas, linha 1324.",
    "Localização": "Mosteiro de Alcobaça, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Sousas, linha 1324.",
    "Nome": "Afonso Peres, pretor de Torres Vedras"
@@ -76932,6 +77686,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Brites Coutinho, filha do marechal Gonçalo Vasques Coutinho, casou com Pedro de Meneses, conde de Viana e de Vila Real e primeiro capitão português de Ceuta. Braamcamp Freire refere-a ao descrever o túmulo do conde na igreja da Graça, em Santarém.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 437; BITAGAP, bioid 14691.",
    "Localização": "Santarém, igreja da Graça, túmulo do conde de Viana",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 437.",
    "Nome": "D. Brites Coutinho, mulher do conde de Viana"
@@ -76947,6 +77702,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria de Meneses serviu como camareira de D. Joana de Castela, conhecida em Portugal como a Excelente Senhora. Com o marido, Rui Gomes da Grã, instituiu o morgado da Torre, em Azeitão. O epitáfio do casal foi registado no Convento de Nossa Senhora da Piedade, em Azeitão.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 943; O Archeólogo Português, vol. 3.",
    "Localização": "Azeitão, mosteiro de Santa Maria da Piedade, casa do capítulo",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 943.",
    "Nome": "D. Maria de Meneses, mulher de Rui Gomes da Grã"
@@ -76962,6 +77718,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Jorge de Meneses foi o 4.º senhor de Cantanhede. Mandou construir na sua Quinta da Várzea, na atual Varziela, a Capela de Nossa Senhora da Misericórdia para nela ser sepultado. A inscrição tumular conserva o seu nome.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Meneses»; Município de Cantanhede, Roteiro Turístico e inventário de capelas.",
    "Localização": "Quinta da Varizela, capela de Nossa Senhora da Misericórdia",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 501. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Jorge de Meneses, senhor de Cantanhede"
@@ -77007,6 +77764,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rui Gomes da Grã foi conselheiro régio e governador da casa de D. Joana de Castela, conhecida em Portugal como a Excelente Senhora. Com a mulher, Maria de Meneses, instituiu o morgado da Torre, em Azeitão. O epitáfio do casal foi registado na casa do capítulo de Santa Maria da Piedade.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 1270; O Archeólogo Português, vol. 3.",
    "Localização": "Azeitão, mosteiro de Santa Maria da Piedade, casa do capítulo",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1270.",
    "Nome": "Rui Gomes da Grã"
@@ -77022,6 +77780,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filipa de Lencastre (1360–1415), filha de João de Gante, tornou-se rainha de Portugal pelo casamento com D. João I em 1387. Foi mãe de D. Duarte e do infante D. Henrique. Morreu em Odivelas, onde recebeu a primeira sepultura, antes da trasladação para o Mosteiro da Batalha.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Castros»; Universidade de Évora, dissertação de Manuela Maria Justino Tomé.",
    "Localização": "Odivelas, sepultura inicial",
    "Informação extra": "Braamcamp Freire, Livro I, Castros — segundo capítulo, linha 692.",
    "Nome": "D. Filipa de Lencastre"
@@ -77037,6 +77796,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Dinis, infante de Portugal, foi filho de D. Pedro I e de Inês de Castro. Viveu em Castela, onde foi senhor de Cifuentes e casou com Joana de Castela. Foi sepultado no Mosteiro de Santa Maria de Guadalupe, na capela dos Quatro Altares referida por Braamcamp Freire.\n\nFontes: Braamcamp Freire, Livro I, Eças, linha 354; Jaime de Salazar y Acha, Las dinastías reales de España en la Edad Media.",
    "Localização": "Guadalupe, Espanha, mosteiro, capela dos Quatro Altares",
    "Informação extra": "Braamcamp Freire, Livro I, Eças, linha 354.",
    "Nome": "Infante D. Dinis, filho de Pedro I e Inês de Castro"
@@ -77097,6 +77857,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Margarida Álvares casou com Gonçalo Camelo Sendeiro, da casa de D. João II. Os cônjuges são identificados no epitáfio do túmulo que partilharam no convento de Nossa Senhora da Conceição, em Matosinhos.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Cunhas».",
    "Localização": "Matosinhos, convento de Nossa Senhora da Conceição, junto ao altar de Santo António",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1192.",
    "Nome": "Margarida Álvares, mulher de Gonçalo Camelo Sendeiro"
@@ -77127,6 +77888,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Guiomar de Vilalobos, condessa de Ourém, apoiou com o marido, João Afonso Telo de Meneses, a construção da igreja da Graça, em Santarém. O templo tornou-se panteão dos Meneses. O epitáfio do casal está documentado no repertório BITAGAP.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 473; Município de Santarém, Igreja de Nossa Senhora da Graça; BITAGAP, texid 20322.",
    "Localização": "Santarém, igreja da Graça, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 473.",
    "Nome": "D. Guiomar de Vilalobos, condessa de Ourém"
@@ -77172,6 +77934,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Rui de Melo assumiu funções no almirantado em meados do século XV. Exerceu inicialmente o ofício durante a menoridade do filho, a quem fora concedido o cargo. Braamcamp Freire situa a sua sepultura na capela-mor do Convento da Trindade, em Lisboa.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 1266; João Pedro Santos Alves, «A evolução do Almirantado Português ao longo da época medieval».",
    "Localização": "Lisboa, convento da Trindade, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1266.",
    "Nome": "Rui de Melo, almirante"
@@ -77187,6 +77950,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Isabel de Castro foi filha de Diogo de Meneses e de Violante de Castro. O seu epitáfio, do lado da Epístola da capela-mor da igreja matriz do Louriçal, identifica os pais e qualifica o enterramento como depósito.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Meneses, linha 484.",
    "Localização": "Louriçal, matriz de Santiago, capela-mor, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 484.",
    "Nome": "D. Isabel de Castro, filha de Diogo de Meneses e Violante"
@@ -77202,6 +77966,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Violante de Castro casou com Diogo de Meneses e foi mãe de Isabel de Castro e de Francisco de Meneses. A sua inscrição funerária foi registada no cruzeiro da igreja matriz de Santiago do Louriçal, do lado da Epístola, junto à do marido.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 116–117.",
    "Localização": "Louriçal, matriz de Santiago, lado da epístola",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 570.",
    "Nome": "D. Violante de Castro, mulher de Diogo de Meneses"
@@ -77217,6 +77982,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Antónia de Albuquerque casou com Tristão da Cunha. O casal figura na genealogia dos Meneses publicada pela Enciclopédia Virtual da Expansão Portuguesa. Braamcamp Freire situa a sua sepultura na capela-mor da igreja matriz de Olhalvo.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Cunhas»; Enciclopédia Virtual da Expansão Portuguesa, genealogia de D. Henrique de Meneses.",
    "Localização": "Olhalvo, matriz, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 803.",
    "Nome": "D. Antónia de Albuquerque, mulher de Tristão da Cunha"
@@ -77232,6 +77998,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Margarida de Miranda foi a primeira mulher de Pedro de Meneses, conde de Viana e primeiro capitão português de Ceuta. Foi mãe de Leonor de Meneses, que casou em 1447 com Fernando de Noronha. O túmulo de Margarida e Pedro encontra-se na igreja da Graça, em Santarém.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 525; «De Ceuta a Santarém: imagem e memória», II Congresso Internacional Los orígenes de la expansión europea.",
    "Localização": "Santarém, igreja da Graça, túmulo do conde de Viana",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 525.",
    "Nome": "D. Margarida de Miranda, primeira mulher do conde de Viana"
@@ -77247,6 +78014,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luísa Guerra foi condessa de Cavaleiros. Está sepultada na igreja da Misericórdia de Óbidos, onde a campa se situa no pavimento, junto do cruzeiro. O Município de Óbidos registou em 2009 a existência de um pergaminho iluminado com a sua árvore genealógica.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 517; Turismo de Portugal, ficha da Igreja da Misericórdia de Óbidos; Município de Óbidos, ata de 2 de fevereiro de 2009.",
    "Localização": "Óbidos, igreja da Misericórdia, pavimento, junto ao cruzeiro",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 517.",
    "Nome": "D. Luísa Gera ou Guerra"
@@ -77262,6 +78030,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria de Vilalobos foi mulher de Lopo Fernandes Pacheco. O seu túmulo encontra-se junto ao do marido na capela de São Cosme e São Damião, no deambulatório da Sé de Lisboa. A data da sua morte diverge na bibliografia.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 533; João Correia de Sá, «Túmulos», Miradas; Pequenas arquiteturas para grandes túmulos, NOVA FCSH.",
    "Localização": "Sé de Lisboa, capela de São Cosme e São Damião",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 533.",
    "Nome": "D. Maria de Vilalobos, mulher de Lopo Fernandes Pacheco"
@@ -77277,6 +78046,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Tristão da Cunha chefiou a embaixada de obediência enviada por D. Manuel I ao papa Leão X, que entrou em Roma em 1514. Da missão ficou correspondência que enviou ao secretário de Estado António Carneiro. Braamcamp Freire situa a sua sepultura na capela-mor da igreja matriz de Olhalvo.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 1297; NOVA FCSH, estudo «Entre o céu e o inferno».",
    "Localização": "Olhalvo, matriz, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1297. Associação heráldica a rever na validação da ficha.",
    "Nome": "Tristão da Cunha"
@@ -77307,6 +78077,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Isabel de Castro, filha de Álvaro Peres de Andrade, senhor do morgado da Anunciada, casou com um filho de Diogo de Meneses. Braamcamp Freire distingue-a da cunhada homónima e regista o seu enterramento na igreja matriz do Louriçal.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Meneses, linha 485.",
    "Localização": "Louriçal, matriz de Santiago, cruzeiro, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 485.",
    "Nome": "D. Isabel de Castro, nora de Diogo de Meneses"
@@ -77322,6 +78093,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco de Meneses foi filho de Diogo de Meneses e de Violante de Castro. O seu epitáfio na igreja matriz de Santiago do Louriçal identifica ambos os pais. A inscrição foi registada do lado do Evangelho da capela-mor.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Meneses, linha 462.",
    "Localização": "Louriçal, matriz de Santiago, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 462. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Francisco de Meneses, filho de Diogo de Meneses"
@@ -77337,6 +78109,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pedro de Meneses, conde de Viana e de Vila Real, foi o primeiro capitão português de Ceuta após a conquista de 1415. Morreu nessa cidade em 1437. Os seus restos mortais foram trasladados para a igreja da Graça, em Santarém, onde repousa junto da primeira mulher.\n\nFontes: Braamcamp Freire, Livro I, Meneses, linha 549; Enciclopédia Virtual da Expansão Portuguesa, NOVA FCSH.",
    "Localização": "Ceuta; ossadas trasladadas para a igreja da Graça, Santarém",
    "Informação extra": "Braamcamp Freire, Livro I, Meneses, linha 549. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Pedro de Meneses, conde de Viana e de Vila Real"
@@ -77352,6 +78125,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Brites Pereira, sobrinha de Nuno Álvares Pereira, casou com Rui de Melo, almirante do reino. Usou a designação de Almiranta no testamento. Morreu em 1483 e foi sepultada na igreja do Convento da Trindade, em Lisboa.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Cunhas, linha 819.",
    "Localização": "Lisboa, convento da Trindade",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 819.",
    "Nome": "D. Brites Pereira, mulher de Rui de Melo"
@@ -77367,6 +78141,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Carneiro foi mestre-escola em Braga e irmão de Luís Carneiro, que administrou a sua capela. Braamcamp Freire situa a sua sepultura na igreja de São Francisco do Porto, na capela do Desagravo, anteriormente dedicada a São João Baptista.\n\nFontes: Braamcamp Freire, Livro I, Cunhas, linha 1118. Arquivos e práticas arquivísticas de famílias de elite, NOVA FCSH.",
    "Localização": "Porto, São Francisco, capela do Desagravo, antes de São João Baptista",
    "Informação extra": "Braamcamp Freire, Livro I, Cunhas, linha 1118.",
    "Nome": "João Carneiro, mestre-escola da Sé de Braga"
@@ -77382,6 +78157,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Maria de Meneses e o marido, Pero de Alcáçova de Vasconcelos, senhor de Figueiró e Pedrógão, fundaram em 1598 o Convento de Nossa Senhora do Carmo, em Figueiró dos Vinhos, para os Carmelitas Descalços. Braamcamp Freire situa a sua sepultura no convento.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2722; Município de Figueiró dos Vinhos, Guia Turístico, p. 42.",
    "Localização": "Figueiró, convento de Nossa Senhora do Carmo",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2722.",
    "Nome": "D. Maria de Meneses, mulher de Pedro da Alcáçova"
@@ -77397,6 +78173,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Mendes de Vasconcelos foi o sexto senhor do morgado do Esporão. Casou com Ana de Ataíde, filha dos primeiros condes da Castanheira, e foi pai de Manuel de Vasconcelos, que mandou renovar a capela do Esporão, na Sé de Évora, em 1620.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Vasconcelos», p. 391.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2891. Associação heráldica a rever na validação da ficha.",
    "Nome": "João Mendes de Vasconcelos, 6.º senhor do Esporão"
@@ -77427,6 +78204,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Álvaro de Portugal foi o filho mais novo de Fernando, 2.º duque de Bragança. Casou com Filipa de Melo e foi pai de Rodrigo, futuro marquês de Ferreira. Viveu no exílio em Castela após a perseguição à Casa de Bragança por D. João II. Braamcamp Freire situa a sua sepultura na capela-mor da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro II, Silvas, linha 236.\nBraamcamp Freire, Livro I, Melos, linha 3199; Enciclopédia Virtual da Expansão Portuguesa, NOVA FCSH, entrada «D. Rodrigo de Melo».",
    "Localização": "Évora, igreja dos Lóios, capela-mor",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 236.\nBraamcamp Freire, Livro I, Melos, linha 3199.",
    "Nome": "D. Álvaro de Portugal"
@@ -77442,6 +78220,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Pero de Alcáçova de Vasconcelos foi senhor de Figueiró e Pedrógão. Em 1598, com a mulher, Maria de Meneses, fundou o Convento de Nossa Senhora do Carmo, em Figueiró dos Vinhos, para os Carmelitas Descalços. O casal foi sepultado no convento.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2997; Município de Figueiró dos Vinhos; O Figueiroense, n.º 16, 2015.",
    "Localização": "Figueiró, convento de Nossa Senhora do Carmo",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2997. Associação heráldica a rever na validação da ficha.",
    "Nome": "Pedro da Alcáçova de Vasconcelos"
@@ -77457,6 +78236,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Guiomar de Melo foi camareira-mor e casou com Álvaro Mendes de Vasconcelos, morgado do Esporão. Está documentada em negócios relativos a herdades e foros no termo de Serpa. Braamcamp Freire situa a sua sepultura na capela do Esporão, na Sé de Évora.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2651; Projeto Invent.arq, arquivo da família Melo.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2651.",
    "Nome": "D. Guiomar de Melo, mulher de Álvaro Mendes de Vasconcelos"
@@ -77502,6 +78282,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Ana de Vasconcelos e Meneses, condessa de Figueiró, esteve ligada à fundação do convento de Nossa Senhora do Carmo de Figueiró dos Vinhos, estabelecido em 1598 para os Carmelitas Descalços. Braamcamp Freire situa a sua sepultura nesse convento.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2585; O Figueiroense, n.º 16, novembro de 2015, p. 8.",
    "Localização": "Figueiró, convento de Nossa Senhora do Carmo",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2585.",
    "Nome": "D. Ana de Vasconcelos e Meneses, condessa de Figueiró"
@@ -77517,6 +78298,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Afonso de Torres, conhecido como o Velho, obteve da regente D. Catarina um alvará para a concessão de armas, mediante prova de nobreza vinda de Valladolid. Mandou fazer à sua custa a capela do Anjo Custódio e de Todos os Santos, sob o arco do coro da igreja de São Francisco de Lisboa. O epitáfio, transcrito por Braamcamp Freire, regista a sua morte em 4 de março de 1560.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Melos, linha 3083.",
    "Localização": "Lisboa, São Francisco, capela sob o arco do coro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3083.",
    "Nome": "Afonso de Torres"
@@ -77532,6 +78314,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Martinho da Costa foi arcebispo de Lisboa. Autorizou a confraria que esteve na origem da Misericórdia de Lisboa, inaugurada em 1498 na capela de Nossa Senhora da Piedade, no claustro da Sé. Braamcamp Freire regista a sua sepultura na mesma catedral.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2736; O Occidente, n.º 707, Hemeroteca Municipal de Lisboa.",
    "Localização": "Sé de Lisboa",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2736.",
    "Nome": "D. Martinho da Costa, arcebispo"
@@ -77562,6 +78345,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Mendes de Vasconcelos, membro do Conselho do Rei, e a mulher, Briolanja de Melo, instituíram uma capela na Sé de Évora. A negociação com o cabido está documentada em 1528 e previa a celebração perpétua de missas. Braamcamp Freire situa a sua sepultura na capela do Esporão.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2892; Arquivo Nacional da Torre do Tombo, Casa de Abrantes, n.º 257; VINCULUM, NOVA FCSH.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2892. Associação heráldica a rever na validação da ficha.",
    "Nome": "João Mendes de Vasconcelos, instituidor da capela do Esporão"
@@ -77577,6 +78361,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Manuel de Vasconcelos, senhor do morgado do Esporão, presidiu à Câmara de Lisboa e foi regedor da Casa da Suplicação. Era filho de João Mendes de Vasconcelos e Ana de Ataíde. Mandou renovar a capela do Esporão em 1620 e ali foi sepultado, na Sé de Évora.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 391–392.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2945. Associação heráldica a rever na validação da ficha.",
    "Nome": "Manuel de Vasconcelos, senhor do Esporão"
@@ -77622,6 +78407,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Damião de Aguiar Ribeiro estudou direito civil e exerceu funções de corregedor em Lisboa durante o reinado do cardeal D. Henrique. É identificado como chanceler-mor na referência de Braamcamp Freire, que situa a sepultura na capela-mor de Santo António dos Capuchos, em Lisboa.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2771; Júlio de Castilho, Lisboa Antiga; Camilo Castelo Branco, Noites de Insónia, n.º 4.",
    "Localização": "Lisboa, Santo António dos Capuchos, capela-mor, lado do evangelho",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2771.",
    "Nome": "Damião de Aguiar Ribeiro, chanceler-mor"
@@ -77637,6 +78423,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco de Vasconcelos foi o primeiro conde de Figueiró e o último administrador do morgadio do Esporão da linha dos Vasconcelos. Morreu sem sucessores. Braamcamp Freire situa a sua sepultura no Convento de Nossa Senhora do Carmo, em Figueiró dos Vinhos.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2643; Projeto Invent.arq, arquivo da família Vasconcelos, morgados do Esporão.",
    "Localização": "Figueiró, convento de Nossa Senhora do Carmo",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2643. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Francisco de Vasconcelos, conde de Figueiró"
@@ -77683,6 +78470,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Luísa de Vilhena, filha de João Nunes da Cunha e de Filipa de Mendonça, foi a primeira mulher de Manuel de Vasconcelos. Foi mãe de Francisco de Vasconcelos, futuro conde de Figueiró. Morreu em 1594 e foi sepultada na capela do Esporão, na Sé de Évora.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, pp. 391–392.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2708.",
    "Nome": "D. Luísa de Vilhena, primeira mulher de Manuel de Vasconcelos"
@@ -77698,6 +78486,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Isabel da Silva tornou-se condessa de Penela pelo casamento com Afonso de Vasconcelos e Meneses, que recebeu o título de 1.º conde em 1471. O casal é identificado no epitáfio da igreja da Graça, em Santarém.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Vasconcelos»; BITAGAP, bioid 2865 e texid 20325.",
    "Localização": "Santarém, igreja da Graça",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2660.",
    "Nome": "D. Isabel da Silva, condessa de Penela"
@@ -77743,6 +78532,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Branca de Vilhena foi a segunda mulher de Rui de Sousa, senhor de Sagres e de Beringel. O casamento é referido num manuscrito genealógico conservado pela Academia das Ciências de Lisboa. Braamcamp Freire regista a sua sepultura junto à entrada da igreja dos Lóios, em Évora.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3238; Academia das Ciências de Lisboa, Biblioteca, manuscrito MV567.",
    "Localização": "Évora, igreja dos Lóios, junto à entrada",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3238.",
    "Nome": "D. Branca de Vilhena, mulher de Rui de Sousa"
@@ -77758,6 +78548,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "O coração de António de Saldanha foi depositado numa ermida da Quinta da Penha Verde, em Sintra. A descrição oitocentista do local menciona uma lápide rasa e as armas dos Castros e dos Saldanhas. O Arquivo Municipal de Sintra conserva um registo iconográfico do monumento.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3131; Arquivo Municipal de Sintra, registo 99850; Indicador dos objectos mais curiosos e de alguns monumentos historicos do reino de Portugal.",
    "Localização": "Quinta da Penha Verde, Sintra (Depósito do coração)",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3131.",
    "Nome": "António de Saldanha"
@@ -77773,6 +78564,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Álvaro de Ataíde, filho do primeiro conde de Atouguia, foi senhor da Castanheira, de Povos e de Cheleiros. Participou na conspiração do duque de Viseu contra D. João II e, após a morte do duque, refugiou-se em Castela. Braamcamp Freire situa a sua sepultura no claustro do Convento de Cristo, em Tomar.\n\nFontes: Braamcamp Freire, Livro I, Melos, linha 3196; Biblioteca Digital de Literatura de Países Lusófonos, Universidade Federal de Santa Catarina.",
    "Localização": "Tomar, Convento de Cristo, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3196.",
    "Nome": "D. Álvaro de Ataíde, senhor da Castanheira"
@@ -77818,6 +78610,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Jorge de Barros instituiu o morgado com sede na Quinta de Vale de Flores, em Santa Iria da Azóia. A sua filha única, Luísa de Barros, veio a suceder no vínculo após a morte do primo Filipe Mendes de Barros e Vasconcelos.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 393.",
    "Localização": "Santa Iria da Azóia, capela da Soledade",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2910.",
    "Nome": "Jorge de Barros"
@@ -77849,6 +78642,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Afonso de Vasconcelos e Meneses (1441–1480) recebeu o título de 1.º conde de Penela em 24 de outubro de 1471. Filho de Fernando de Vasconcelos, senhor de Soalhães, casou com Isabel da Silva. O epitáfio do casal encontra-se na igreja da Graça, em Santarém.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Vasconcelos»; BITAGAP, bioid 2865 e texid 20325.",
    "Localização": "Santarém, igreja da Graça",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2572.",
    "Nome": "D. Afonso de Vasconcelos e Meneses, conde de Penela"
@@ -77939,6 +78733,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "João Rodrigues de Vasconcelos e Sousa (1593–1658), 2.º conde de Castelo Melhor, foi o 19.º governador-geral do Brasil. Era filho de Luís de Vasconcelos e Sousa, alcaide-mor e comendador de Pombal. Braamcamp Freire situa a sua sepultura no Convento de Santo António, em Ponte de Lima.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2901; Enciclopédia Virtual da Expansão Portuguesa, NOVA FCSH.",
    "Localização": "Ponte de Lima, convento de Santo António",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2901.",
    "Nome": "João Rodrigues de Vasconcelos e Sousa, conde de Castelo Melhor"
@@ -77954,6 +78749,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Helena de Noronha, senhora do morgado de Pancas, foi filha de João da Costa e de Inês de Noronha e segunda mulher de Manuel de Vasconcelos. Instituiu um morgado que anexou ao do Esporão. Morreu em Lisboa a 27 de outubro de 1619 e foi sepultada na capela do Esporão, na Sé de Évora.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, p. 391.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2652.",
    "Nome": "D. Helena de Noronha, segunda mulher de Manuel de Vasconcelos"
@@ -77969,6 +78765,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "António Pereira do Soto exerceu o cargo de meirinho do Santo Ofício, com funções na execução de ordens do tribunal inquisitorial. Braamcamp Freire regista a sua sepultura no claustro do Convento de São João Evangelista, conhecido como Convento dos Lóios, em Évora.\n\nFonte: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Melos».",
    "Localização": "Évora, convento dos Lóios, claustro",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3147.",
    "Nome": "António Pereira do Soto, meirinho do Santo Ofício"
@@ -78029,6 +78826,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Briolanja de Melo e o marido, João Mendes de Vasconcelos, instituíram uma capela na Sé de Évora. A construção está documentada na correspondência trocada em 1528 entre o cabido, o rei e o cardeal. Braamcamp Freire situa a sua sepultura na capela do Esporão.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2611; Arquivo Nacional da Torre do Tombo, Casa de Abrantes, n.º 257; VINCULUM, NOVA FCSH.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2611.",
    "Nome": "D. Briolanja de Melo"
@@ -78044,6 +78842,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Fernando de Vasconcelos e Meneses governou o arcebispado de Lisboa em meados do século XVI. A documentação eclesiástica conserva a sua identificação como arcebispo da cidade. Braamcamp Freire situa a sua sepultura na Sé de Lisboa, junto da de D. Martinho da Costa.\n\nFontes: Braamcamp Freire, Brasões da Sala de Sintra, livro I, «Vasconcelos»; Vieira da Silva, Cousas Passadas, Arquivo Municipal de Lisboa.",
    "Localização": "Sé de Lisboa, junto de D. Martinho da Costa",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2634. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. Fernando de Vasconcelos, arcebispo"
@@ -78059,6 +78858,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "André de Barros foi pai de Antónia de Barros e avô materno de Filipe Mendes de Barros e Vasconcelos, que herdou o morgado da Quinta de Vale de Flores pela mãe. Braamcamp Freire situa a sua sepultura na capela da Soledade, em Santa Iria da Azóia.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra, livro I, capítulo «Vasconcelos», p. 393 e passagem sobre a capela da Soledade.",
    "Localização": "Santa Iria da Azóia, capela da Soledade",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2525.",
    "Nome": "André de Barros"
@@ -78089,6 +78889,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "António de Melo, filho de Jorge de Melo, bispo da Guarda, casou com Joana da Silva. D. João III confirmou-lhe em 1530 os privilégios de uma herdade no Porro, termo de Évora. Foi sepultado junto às grades do coro baixo da igreja do Convento de São Bernardo, em Portalegre.\n\nFonte: Anselmo Braamcamp Freire, Brasões da Sala de Sintra. Braamcamp Freire, Livro I, Melos, linha 3222.",
    "Localização": "Portalegre, convento de São Bernardo, junto às grades do coro baixo",
    "Informação extra": "Braamcamp Freire, Livro I, Melos, linha 3222. Associação heráldica a rever na validação da ficha.",
    "Nome": "D. António de Melo"
@@ -78104,6 +78905,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Álvaro Mendes de Vasconcelos foi morgado do Esporão. Em 1489, ele e a mulher, Guiomar de Melo, reforçaram o vínculo com a anexação das respetivas terças. Braamcamp Freire situa a sua sepultura na capela do Esporão da Sé de Évora.\n\nFontes: Braamcamp Freire, Livro I, Vasconcelos, linha 2519; Projeto Invent.arq, arquivo da família Vasconcelos, morgados do Esporão.",
    "Localização": "Sé de Évora, capela do Esporão",
    "Informação extra": "Braamcamp Freire, Livro I, Vasconcelos, linha 2519. Associação heráldica a rever na validação da ficha.",
    "Nome": "Álvaro Mendes de Vasconcelos"
