@@ -1,5 +1,33 @@
 [
  {
+  "nome": "Manuel António Rodrigues Correia",
+  "areas": [
+   "Política",
+   "Advocacia"
+  ],
+  "cemiterios": [
+   "Incerto"
+  ],
+  "rotas": [],
+  "nascimento": "19/02/1965",
+  "morte": "11/12/2026",
+  "foto": "fotos/433f3ddb5a6d813d89d0db83409491fd.jpg",
+  "fotos": [
+   "fotos/433f3ddb5a6d813d89d0db83409491fd.jpg"
+  ],
+  "detalhes": {
+   "Área": "Política, Advocacia",
+   "Biografia": "Advogado e político português, conhecido publicamente como Manuel António Correia. Nasceu na freguesia dos Canhas, no concelho da Ponta do Sol, Madeira. Presidiu ao conselho diretivo do Instituto de Habitação da Madeira e foi secretário regional do Ambiente e Recursos Naturais nos governos de Alberto João Jardim, entre 2000 e 2015. Disputou a liderança do PSD-Madeira e manteve intervenção pública no debate político regional. Faleceu em 11 de dezembro de 2026, aos 61 anos.",
+   "Data de morte": "11/12/2026",
+   "Localização": "Incerto",
+   "Informação extra": "Nome público: Manuel António Correia. Óbito e anúncio: 11/12/2026. Identidade e ligação à Madeira confirmadas por fontes partidárias, RTP e comunicado do Governo Regional citado pela Lusa. Notoriedade anterior demonstrada pela cobertura RTP de 17/12/2024. Cemitério, localização e jazigo: Incerto; não encontrada confirmação pública verificável. Fotografia publicada pelo PSD, carregada como ficheiro.",
+   "Cemitério": "Incerto",
+   "N de jazigo": "Incerto",
+   "Data de nascimento": "19/02/1965",
+   "Nome": "Manuel António Rodrigues Correia"
+  }
+ },
+ {
   "nome": "Pedro André Branco Lemos",
   "areas": [
    "Artes"
@@ -3378,6 +3406,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Martim Peres de São Cosmado, identificado na forma latina Martinus Petri nas Inquirições de D. Afonso III. Os depoimentos citados por Braamcamp Freire apontam-no como um dos vendedores de bens no Pinheiro a Fernão Canelas.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 302, nota sobre a quinta do Pinheiro.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3407.",
    "Nome": "Martinus Petri"
   }
@@ -3930,6 +3959,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de D. João Afonso de Albuquerque e mulher de Gonçalo Teles. Braamcamp Freire distingue-a pelo casamento e remete para a sua carta de legitimação, registada na chancelaria de D. Fernando.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 288, nota 2, e índice, entrada «Maria Afonso».",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3371.",
    "Nome": "Maria Afonso"
   }
@@ -4219,6 +4249,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Mãe de Brites Anes, mulher de Diogo Fernandes de Almeida, e de D. Fernando da Guerra, arcebispo de Braga. Morreu em Braga a 8 de abril de 1440, segundo o documento citado por Braamcamp Freire.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 350.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3372.\nBraamcamp Freire, Livro I, Retoques, linha 4250.\nBraamcamp Freire, Livro I, Vasconcelos, linha 2949.",
    "Nome": "Maria Anes"
   }
@@ -5097,6 +5128,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Mulher de Carlos, o Temerário. Braamcamp Freire refere o casal quando Carlos ainda era conde de Charolais e cita uma descrição das cortinas do seu quarto para comparar o mobiliário da época.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 385, nota 1.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3241.",
    "Nome": "Isabel de Bourbon"
   }
@@ -6449,6 +6481,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Francisco Leitão Ferreira foi beneficiado e académico real de número. Escreveu as Notícias da vida de André de Resende, que Braamcamp Freire publicou e anotou, e compilou um catálogo dos bispos de Coimbra, citado a propósito de Afonso Nogueira.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 391, e lista de trabalhos do autor, n.º 100.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3161.",
    "Nome": "Francisco Leilão lerreira"
   }
@@ -7043,6 +7076,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi morto no termo de Trancoso antes de 9 de agosto de 1456. Braamcamp Freire identifica-o entre as vítimas mencionadas numa carta de perdão concedida nessa data a Rui Lopes de Almeida.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 402, nota 3.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3131.",
    "Nome": "Fernão Vaz Quaresma"
   }
@@ -7115,6 +7149,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Promoveu a publicação da correspondência relativa aos negócios da Holanda. Uma nota da revisão de Brasões da Sala de Sintra assinala que a edição estava em impressão e que se previa a publicação em três volumes.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 384, nota 1.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3097.",
    "Nome": "Edgar Prestage"
   }
@@ -7159,6 +7194,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Conde de Cambridge e depois duque de York, era tio do rei Ricardo II de Inglaterra. Braamcamp Freire refere-o no contexto dos contactos que D. Fernando de Portugal manteve com a corte inglesa, por intermédio de João Fernandes de Andeiro, para negociar auxílio mútuo contra Castela.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 290.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3098.",
    "Nome": "Edmond Langley"
   }
@@ -7775,6 +7811,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Autor da Política moral e civil. Na análise do brasão dos Almeidas, Braamcamp Freire inclui-o entre os autores que reproduziram a descrição de três besantes originalmente impressa na Monarchia Lusitana.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 285, nota 3.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 3060.",
    "Nome": "Damião António de Lemos Faria e Castro"
   }
@@ -8806,6 +8843,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filho de D. Pedro Niño, conde de Buelna, e neto materno do infante D. João, filho de D. Pedro I. Participou no passo de armas da ponte de Órbigo, perto de Astorga. Braamcamp Freire esclarece que este participante era castelhano, apesar do nome com que figura no relato.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 313, nota sobre o passo de armas de Órbigo.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2948.",
    "Nome": "D. João de Portugal"
   }
@@ -9847,6 +9885,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Carlos de Bourbon, barão de Malause e filho natural de João II, duque de Bourbon. Braamcamp Freire identifica-o como avô de Henrique de Bourbon, também barão de Malause, ao explicar a ascendência de Madalena de Bourbon e da condessa dos Arcos, Vitória de Cardaillac.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 365.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2781.",
    "Nome": "Carlos Bourbon"
   }
@@ -10252,6 +10291,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Autor da Nobiliarchia portugueza. Braamcamp Freire examina a sua descrição do brasão dos Almeidas e assinala que esta reproduziu o número de besantes inicialmente impresso na Monarchia Lusitana, apesar de a errata dessa obra o corrigir.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Almeidas», p. 285, nota 3.",
    "Informação extra": "Braamcamp Freire, Livro II, Almeidas, linha 2731.",
    "Nome": "António de Vilasboas e Sampaio"
   }
@@ -12417,6 +12457,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Foi encarregado de redigir a regra da Ordem do Templo após a aprovação da ordem no concílio de Troyes, em 1128. Braamcamp Freire refere que a tarefa lhe coube depois de Bernardo a ter recusado.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 244.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2543.",
    "Nome": "João de San Miguel"
   }
@@ -12562,6 +12603,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Natural da Sertã, onde viveu e teve um benefício na matriz de São Pedro, foi autor de um nobiliário conservado na Biblioteca Nacional de Lisboa. Consultou cartórios da Sertã, de Pedrógão e de outros lugares próximos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», passagem sobre a tradição da morte de Miguel Leitão.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2536.",
    "Nome": "Jacinto Leitão Manso de Lima"
   }
@@ -12855,6 +12897,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "A memória de D. Afonso de Meneses situa-o no grupo do Minho durante as disputas por lugares no Colégio de São Paulo, em Coimbra, na época em que D. Afonso fez o acto de bacharel.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 274.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2552.",
    "Nome": "João Rodrigues Pinto"
   }
@@ -13114,6 +13157,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Sacerdote que acompanhou o oratoriano Francisco Pedroso a Benfica. Segundo a memória de D. Afonso Manuel de Meneses, registava por escrito os depoimentos recolhidos por Pedroso durante as inquirições.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 277–279.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2591.",
    "Nome": "Manuel Rodrigues"
   }
@@ -13246,6 +13290,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "É referido na memória de D. Afonso de Meneses como membro do grupo de Lisboa nas disputas por lugares no Colégio de São Paulo, em Coimbra. Entre os membros do mesmo grupo figurava Pedro Sanches Farinha, futuro reitor da Universidade.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 274.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2573.",
    "Nome": "Lourenço Brandão"
   }
@@ -13629,6 +13674,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Infante referido na autobiografia de D. Afonso Manuel de Meneses. Recebeu-o com apreço após regressar da Alemanha e convidou-o para jantar no convento da Convalescença, a 7 de setembro de 1736.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 279–280.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2418.",
    "Nome": "D. Manuel de Belas"
   }
@@ -13975,6 +14021,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Parente do secretário Mendo de Foios, que apoiou a sua candidatura a um lugar em Coimbra. A memória de D. Afonso Manuel de Meneses inclui Francisco Guedes entre os dois candidatos que lhe foram preferidos nas disputas pelos lugares dos colégios.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 274.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2493.",
    "Nome": "Francisco Guedes"
   }
@@ -14637,6 +14684,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Comissário da Cruzada. D. Afonso Manuel de Meneses inclui-o entre as pessoas que, segundo a sua memória, reviram os autos do litígio relativo à quinta de Benfica.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Andradas», p. 279.",
    "Informação extra": "Braamcamp Freire, Livro II, Andradas, linha 2373.\nBraamcamp Freire, Livro I, Retoques, linha 4059.\nBraamcamp Freire, Livro I, Sousas, linha 1512.",
    "Nome": "D. Francisco de Sousa"
   }
@@ -15707,6 +15755,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Coronel em Elvas, foi nomeado procurador do número nessa vila por carta de 23 de janeiro de 1499. Braamcamp Freire cita o documento ao discutir o uso antigo do título de coronel em Portugal.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Albuquerques», p. 234, nota 1.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 2269.",
    "Nome": "Tristão Reimão"
   }
@@ -19060,6 +19109,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Exerceu o ofício de mestre de meninos. Braamcamp Freire identifica-o com esse ofício no capítulo dedicado aos Albuquerques, na passagem sobre os Mousinhos.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Albuquerques», p. 223.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 2058.",
    "Nome": "Francisco Fernandes Maneta"
   }
@@ -20573,6 +20623,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Filha de Gonçalo Fernandes Carrilho e de Catarina da Serra, casou com Manuel Gil Velho. Braamcamp Freire identifica-os como quintos avós de Pedro Mamede Mousinho de Albuquerque.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Albuquerques», p. 228, 231.",
    "Informação extra": "Braamcamp Freire, Livro II, Albuquerques, linha 1757.",
    "Nome": "Catarina Carrilho da Serra"
   }
@@ -24671,6 +24722,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Princesa de Holstein, filha de Frederico Guilherme, duque de Holstein-Beck, e de Maria Antonieta Josefina, condessa de Sanfré. Casou com Manuel de Sousa Calhariz e era irmã de Maria Bárbara Amália de Holstein.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Silvas», p. 127.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1388.",
    "Nome": "Mariana Leopoldina Holstein"
   }
@@ -25982,6 +26034,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Recebeu em 1785 o título de conde de Pombeiro por via do casamento e entrou para o Conselho de Estado em 1796. Exerceu a regedoria da Casa da Suplicação, acompanhou a família real para o Brasil em 1807 e morreu naquele país em abril de 1812.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Silvas», p. 166.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1276.",
    "Nome": "José de Vasconcelos e Sousa"
   }
@@ -26670,6 +26723,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Membro da família de La Rochefoucauld, casou com Helena de Fonsèque, senhora da baronia de Surgères. Braamcamp Freire menciona o casamento ao seguir o ramo francês descendente dos Silvas e dos Fonsecas.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Silvas», passagem sobre a baronia de Surgères.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1179.",
    "Nome": "Isaque de la Rochefoncauld"
   }
@@ -27908,6 +27962,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Recebeu carta de desembargador do cível em julho de 1473. Braamcamp Freire cita esse diploma por ainda nele constar como regedor da Casa do Cível Pedro Vaz de Melo, conde da Atalaia.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Silvas», p. 172, nota 6.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 1131.",
    "Nome": "Gonçalo Garcia"
   }
@@ -35781,6 +35836,7 @@
   "foto": "",
   "fotos": [],
   "detalhes": {
+   "Biografia": "Cardeal e arcebispo de Évora, foi nomeado regedor das justiças da Casa da Suplicação por decreto de 15 de janeiro de 1825, no mesmo dia em que deixou o Ministério da Justiça. Foi promovido a patriarca de Lisboa no ano seguinte e morreu em 3 de janeiro de 1840.\n\nFonte — Anselmo Braamcamp Freire, Brasões da Sala de Sintra, Livro II, «Silvas», p. 167.",
    "Informação extra": "Braamcamp Freire, Livro II, Silvas, linha 451.",
    "Nome": "D. Frei Patrício da Silva"
   }
